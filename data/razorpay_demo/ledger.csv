@@ -1,0 +1,2 @@
+record_id,source_system,reference_id,amount,currency,posted_at,description
+l-inv-001,ledger,RP-INV-001,1200.00,INR,2026-05-01T09:00:00+00:00,SETTLEMENT COLLECTION

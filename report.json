@@ -1,0 +1,2891 @@
+{
+  "run_metadata": {
+    "seed": 42,
+    "record_count": 77,
+    "run_id": "run-03da27b4ea8b6ec5",
+    "rule_version": "2.0",
+    "schema_version": 2,
+    "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+    "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+    "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+    "source_pair": [
+      "bank",
+      "ledger"
+    ],
+    "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+  },
+  "summary": {
+    "schema_version": 2,
+    "total_records": 77,
+    "eligible_records": 77,
+    "data_quality_rejects": 0,
+    "matched_pairs": 31,
+    "matched_records": 62,
+    "unmatched_records": 15,
+    "record_match_rate": 0.8052,
+    "pair_match_rate": 0.8158,
+    "matches_by_rule": {
+      "EXACT_REFERENCE_MATCH": 22,
+      "AMOUNT_DATE_WINDOW_MATCH": 5,
+      "FUZZY_DESCRIPTION_MATCH": 4
+    },
+    "monetary_metrics": {
+      "EUR": {
+        "gross_record_value": "500.00",
+        "matched_record_value": "0.00",
+        "unresolved_record_value": "500.00",
+        "record_value_coverage_rate": 0.0,
+        "bank_gross_value": "0.00",
+        "bank_matched_value": "0.00",
+        "economic_cash_coverage_rate": 0.0
+      },
+      "INR": {
+        "gross_record_value": "171705.75",
+        "matched_record_value": "162956.75",
+        "unresolved_record_value": "8749.00",
+        "record_value_coverage_rate": 0.949,
+        "bank_gross_value": "86175.50",
+        "bank_matched_value": "81476.50",
+        "economic_cash_coverage_rate": 0.9455
+      },
+      "USD": {
+        "gross_record_value": "500.00",
+        "matched_record_value": "0.00",
+        "unresolved_record_value": "500.00",
+        "record_value_coverage_rate": 0.0,
+        "bank_gross_value": "500.00",
+        "bank_matched_value": "0.00",
+        "economic_cash_coverage_rate": 0.0
+      }
+    },
+    "processing_time_ms": 0.533,
+    "throughput_records_per_second": 144465.29,
+    "monetary_exclusions": []
+  },
+  "exception_breakdown": {
+    "MISSING_COUNTERPART": 1,
+    "AMOUNT_MISMATCH": 2,
+    "DUPLICATE_REFERENCE": 3,
+    "AMBIGUOUS_MATCH": 3,
+    "CURRENCY_MISMATCH": 2,
+    "STALE_TIMESTAMP": 2,
+    "DESCRIPTION_TOO_FUZZY": 2,
+    "DATA_FORMAT_ERROR": 0
+  },
+  "decisions": [
+    {
+      "record_id": "bank-001",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "ledger-001",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-001",
+        "amount_variance": 0.0
+      },
+      "amount": 1924.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "bank-002",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "ledger-002",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-002",
+        "amount_variance": 0.0
+      },
+      "amount": 509.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "bank-003",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "ledger-003",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-003",
+        "amount_variance": 0.0
+      },
+      "amount": 4606.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "bank-004",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "ledger-004",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-004",
+        "amount_variance": 0.0
+      },
+      "amount": 4112.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "bank-005",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "ledger-005",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-005",
+        "amount_variance": 0.0
+      },
+      "amount": 3757.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "bank-006",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "ledger-006",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-006",
+        "amount_variance": 0.0
+      },
+      "amount": 2386.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "bank-007",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "ledger-007",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-007",
+        "amount_variance": 0.0
+      },
+      "amount": 1779.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "bank-008",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "ledger-008",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-008",
+        "amount_variance": 0.0
+      },
+      "amount": 1524.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "bank-009",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "ledger-009",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-009",
+        "amount_variance": 0.0
+      },
+      "amount": 7012.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "bank-010",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "ledger-010",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-010",
+        "amount_variance": 0.0
+      },
+      "amount": 620.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "bank-011",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "ledger-011",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-011",
+        "amount_variance": 0.0
+      },
+      "amount": 588.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "bank-012",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "ledger-012",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-012",
+        "amount_variance": 0.0
+      },
+      "amount": 1635.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "bank-013",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "ledger-013",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-013",
+        "amount_variance": 0.0
+      },
+      "amount": 3682.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "bank-014",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "ledger-014",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-014",
+        "amount_variance": 0.0
+      },
+      "amount": 3911.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "bank-015",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "ledger-015",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-015",
+        "amount_variance": 0.0
+      },
+      "amount": 8379.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "bank-016",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "ledger-016",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-016",
+        "amount_variance": 0.0
+      },
+      "amount": 534.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "bank-017",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "ledger-017",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-017",
+        "amount_variance": 0.0
+      },
+      "amount": 3357.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "bank-018",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "ledger-018",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-018",
+        "amount_variance": 0.0
+      },
+      "amount": 6973.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "bank-019",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "ledger-019",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-019",
+        "amount_variance": 0.0
+      },
+      "amount": 3711.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "bank-020",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "ledger-020",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-020",
+        "amount_variance": 0.0
+      },
+      "amount": 7459.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "bank-021",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "ledger-021",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-021",
+        "amount_variance": 0.0
+      },
+      "amount": 4657.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "bank-022",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "ledger-022",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-022",
+        "amount_variance": 0.0
+      },
+      "amount": 206.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "bank-023",
+      "status": "MATCHED",
+      "rule": "AMOUNT_DATE_WINDOW_MATCH",
+      "confidence": 0.9,
+      "matched_with": "ledger-023",
+      "exception_reason": null,
+      "evidence": {
+        "amount_difference": 0.75,
+        "date_difference_days": 1.0
+      },
+      "amount": 400.0,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "bank-024",
+      "status": "MATCHED",
+      "rule": "AMOUNT_DATE_WINDOW_MATCH",
+      "confidence": 0.9,
+      "matched_with": "ledger-024",
+      "exception_reason": null,
+      "evidence": {
+        "amount_difference": 0.75,
+        "date_difference_days": 1.0
+      },
+      "amount": 475.0,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "bank-025",
+      "status": "MATCHED",
+      "rule": "AMOUNT_DATE_WINDOW_MATCH",
+      "confidence": 0.9,
+      "matched_with": "ledger-025",
+      "exception_reason": null,
+      "evidence": {
+        "amount_difference": 0.75,
+        "date_difference_days": 1.0
+      },
+      "amount": 550.0,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "bank-026",
+      "status": "MATCHED",
+      "rule": "AMOUNT_DATE_WINDOW_MATCH",
+      "confidence": 0.9,
+      "matched_with": "ledger-026",
+      "exception_reason": null,
+      "evidence": {
+        "amount_difference": 0.75,
+        "date_difference_days": 1.0
+      },
+      "amount": 625.0,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "bank-027",
+      "status": "MATCHED",
+      "rule": "AMOUNT_DATE_WINDOW_MATCH",
+      "confidence": 0.9,
+      "matched_with": "ledger-027",
+      "exception_reason": null,
+      "evidence": {
+        "amount_difference": 0.75,
+        "date_difference_days": 1.0
+      },
+      "amount": 700.0,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "bank-028",
+      "status": "MATCHED",
+      "rule": "FUZZY_DESCRIPTION_MATCH",
+      "confidence": 0.75,
+      "matched_with": "ledger-028",
+      "exception_reason": null,
+      "evidence": {
+        "amount_difference": 0.0,
+        "date_difference_days": 4.0,
+        "description_similarity": 1.0
+      },
+      "amount": 1200.0,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "bank-029",
+      "status": "MATCHED",
+      "rule": "FUZZY_DESCRIPTION_MATCH",
+      "confidence": 0.75,
+      "matched_with": "ledger-029",
+      "exception_reason": null,
+      "evidence": {
+        "amount_difference": 0.0,
+        "date_difference_days": 4.0,
+        "description_similarity": 1.0
+      },
+      "amount": 1300.0,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "bank-030",
+      "status": "MATCHED",
+      "rule": "FUZZY_DESCRIPTION_MATCH",
+      "confidence": 0.75,
+      "matched_with": "ledger-030",
+      "exception_reason": null,
+      "evidence": {
+        "amount_difference": 0.0,
+        "date_difference_days": 4.0,
+        "description_similarity": 1.0
+      },
+      "amount": 1400.0,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "bank-031",
+      "status": "MATCHED",
+      "rule": "FUZZY_DESCRIPTION_MATCH",
+      "confidence": 0.75,
+      "matched_with": "ledger-031",
+      "exception_reason": null,
+      "evidence": {
+        "amount_difference": 0.0,
+        "date_difference_days": 4.0,
+        "description_similarity": 1.0
+      },
+      "amount": 1500.0,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "bank-032",
+      "status": "UNMATCHED",
+      "rule": null,
+      "confidence": null,
+      "matched_with": null,
+      "exception_reason": "AMOUNT_MISMATCH",
+      "evidence": {
+        "amounts": [
+          1000.0,
+          1500.0
+        ],
+        "variance": 0.3333
+      },
+      "amount": 1000.0,
+      "currency": "INR",
+      "severity": "HIGH",
+      "recommended_action": "Review source entries and confirm whether a partial settlement or data-entry error occurred",
+      "approval_required": true,
+      "stop_condition": "Do not auto-adjust either source"
+    },
+    {
+      "record_id": "bank-033",
+      "status": "UNMATCHED",
+      "rule": null,
+      "confidence": null,
+      "matched_with": null,
+      "exception_reason": "CURRENCY_MISMATCH",
+      "evidence": {
+        "candidate_id": "ledger-033",
+        "currencies": [
+          "USD",
+          "EUR"
+        ]
+      },
+      "amount": 500.0,
+      "currency": "USD",
+      "severity": "HIGH",
+      "recommended_action": "Verify FX treatment and source currency configuration",
+      "approval_required": true,
+      "stop_condition": "Do not compare or adjust amounts across currencies"
+    },
+    {
+      "record_id": "bank-034",
+      "status": "UNMATCHED",
+      "rule": null,
+      "confidence": null,
+      "matched_with": null,
+      "exception_reason": "STALE_TIMESTAMP",
+      "evidence": {
+        "candidate_id": "ledger-034"
+      },
+      "amount": 700.0,
+      "currency": "INR",
+      "severity": "MEDIUM",
+      "recommended_action": "Check posting-date lag between the bank and ledger systems",
+      "approval_required": false,
+      "stop_condition": "Do not close the exception until timing is confirmed"
+    },
+    {
+      "record_id": "bank-035",
+      "status": "UNMATCHED",
+      "rule": null,
+      "confidence": null,
+      "matched_with": null,
+      "exception_reason": "DESCRIPTION_TOO_FUZZY",
+      "evidence": {
+        "candidate_id": "ledger-035",
+        "description_similarity": 0.258
+      },
+      "amount": 800.0,
+      "currency": "INR",
+      "severity": "MEDIUM",
+      "recommended_action": "Request manual confirmation of the transaction description",
+      "approval_required": true,
+      "stop_condition": "Do not match on description alone"
+    },
+    {
+      "record_id": "bank-ambiguous",
+      "status": "UNMATCHED",
+      "rule": null,
+      "confidence": null,
+      "matched_with": null,
+      "exception_reason": "AMBIGUOUS_MATCH",
+      "evidence": {
+        "pass": 2,
+        "candidate_count": 2
+      },
+      "amount": 300.0,
+      "currency": "INR",
+      "severity": "HIGH",
+      "recommended_action": "Review candidate records and add a discriminating field",
+      "approval_required": true,
+      "stop_condition": "Do not select a candidate automatically"
+    },
+    {
+      "record_id": "bank-duplicate-a",
+      "status": "UNMATCHED",
+      "rule": null,
+      "confidence": null,
+      "matched_with": null,
+      "exception_reason": "DUPLICATE_REFERENCE",
+      "evidence": {
+        "candidate_count": 1,
+        "duplicate_count": 2,
+        "reference_id": "DUP-001"
+      },
+      "amount": 450.0,
+      "currency": "INR",
+      "severity": "HIGH",
+      "recommended_action": "Deduplicate the source records before reconciliation",
+      "approval_required": true,
+      "stop_condition": "Block automatic reconciliation for this reference"
+    },
+    {
+      "record_id": "bank-duplicate-b",
+      "status": "UNMATCHED",
+      "rule": null,
+      "confidence": null,
+      "matched_with": null,
+      "exception_reason": "DUPLICATE_REFERENCE",
+      "evidence": {
+        "candidate_count": 1,
+        "duplicate_count": 2,
+        "reference_id": "DUP-001"
+      },
+      "amount": 450.0,
+      "currency": "INR",
+      "severity": "HIGH",
+      "recommended_action": "Deduplicate the source records before reconciliation",
+      "approval_required": true,
+      "stop_condition": "Block automatic reconciliation for this reference"
+    },
+    {
+      "record_id": "bank-missing",
+      "status": "UNMATCHED",
+      "rule": null,
+      "confidence": null,
+      "matched_with": null,
+      "exception_reason": "MISSING_COUNTERPART",
+      "evidence": {
+        "closest_candidate_id": "ledger-035"
+      },
+      "amount": 999.0,
+      "currency": "INR",
+      "severity": "LOW",
+      "recommended_action": "Check settlement timing and confirm the counterpart exists in the other source",
+      "approval_required": false,
+      "stop_condition": "Do not create a ledger entry automatically"
+    },
+    {
+      "record_id": "ledger-001",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "bank-001",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-001",
+        "amount_variance": 0.0
+      },
+      "amount": 1924.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "ledger-002",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "bank-002",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-002",
+        "amount_variance": 0.0
+      },
+      "amount": 509.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "ledger-003",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "bank-003",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-003",
+        "amount_variance": 0.0
+      },
+      "amount": 4606.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "ledger-004",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "bank-004",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-004",
+        "amount_variance": 0.0
+      },
+      "amount": 4112.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "ledger-005",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "bank-005",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-005",
+        "amount_variance": 0.0
+      },
+      "amount": 3757.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "ledger-006",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "bank-006",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-006",
+        "amount_variance": 0.0
+      },
+      "amount": 2386.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "ledger-007",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "bank-007",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-007",
+        "amount_variance": 0.0
+      },
+      "amount": 1779.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "ledger-008",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "bank-008",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-008",
+        "amount_variance": 0.0
+      },
+      "amount": 1524.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "ledger-009",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "bank-009",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-009",
+        "amount_variance": 0.0
+      },
+      "amount": 7012.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "ledger-010",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "bank-010",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-010",
+        "amount_variance": 0.0
+      },
+      "amount": 620.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "ledger-011",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "bank-011",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-011",
+        "amount_variance": 0.0
+      },
+      "amount": 588.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "ledger-012",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "bank-012",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-012",
+        "amount_variance": 0.0
+      },
+      "amount": 1635.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "ledger-013",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "bank-013",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-013",
+        "amount_variance": 0.0
+      },
+      "amount": 3682.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "ledger-014",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "bank-014",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-014",
+        "amount_variance": 0.0
+      },
+      "amount": 3911.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "ledger-015",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "bank-015",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-015",
+        "amount_variance": 0.0
+      },
+      "amount": 8379.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "ledger-016",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "bank-016",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-016",
+        "amount_variance": 0.0
+      },
+      "amount": 534.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "ledger-017",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "bank-017",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-017",
+        "amount_variance": 0.0
+      },
+      "amount": 3357.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "ledger-018",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "bank-018",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-018",
+        "amount_variance": 0.0
+      },
+      "amount": 6973.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "ledger-019",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "bank-019",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-019",
+        "amount_variance": 0.0
+      },
+      "amount": 3711.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "ledger-020",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "bank-020",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-020",
+        "amount_variance": 0.0
+      },
+      "amount": 7459.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "ledger-021",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "bank-021",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-021",
+        "amount_variance": 0.0
+      },
+      "amount": 4657.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "ledger-022",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "confidence": 1.0,
+      "matched_with": "bank-022",
+      "exception_reason": null,
+      "evidence": {
+        "reference_id": "INV-022",
+        "amount_variance": 0.0
+      },
+      "amount": 206.25,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "ledger-023",
+      "status": "MATCHED",
+      "rule": "AMOUNT_DATE_WINDOW_MATCH",
+      "confidence": 0.9,
+      "matched_with": "bank-023",
+      "exception_reason": null,
+      "evidence": {
+        "amount_difference": 0.75,
+        "date_difference_days": 1.0
+      },
+      "amount": 400.75,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "ledger-024",
+      "status": "MATCHED",
+      "rule": "AMOUNT_DATE_WINDOW_MATCH",
+      "confidence": 0.9,
+      "matched_with": "bank-024",
+      "exception_reason": null,
+      "evidence": {
+        "amount_difference": 0.75,
+        "date_difference_days": 1.0
+      },
+      "amount": 475.75,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "ledger-025",
+      "status": "MATCHED",
+      "rule": "AMOUNT_DATE_WINDOW_MATCH",
+      "confidence": 0.9,
+      "matched_with": "bank-025",
+      "exception_reason": null,
+      "evidence": {
+        "amount_difference": 0.75,
+        "date_difference_days": 1.0
+      },
+      "amount": 550.75,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "ledger-026",
+      "status": "MATCHED",
+      "rule": "AMOUNT_DATE_WINDOW_MATCH",
+      "confidence": 0.9,
+      "matched_with": "bank-026",
+      "exception_reason": null,
+      "evidence": {
+        "amount_difference": 0.75,
+        "date_difference_days": 1.0
+      },
+      "amount": 625.75,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "ledger-027",
+      "status": "MATCHED",
+      "rule": "AMOUNT_DATE_WINDOW_MATCH",
+      "confidence": 0.9,
+      "matched_with": "bank-027",
+      "exception_reason": null,
+      "evidence": {
+        "amount_difference": 0.75,
+        "date_difference_days": 1.0
+      },
+      "amount": 700.75,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "ledger-028",
+      "status": "MATCHED",
+      "rule": "FUZZY_DESCRIPTION_MATCH",
+      "confidence": 0.75,
+      "matched_with": "bank-028",
+      "exception_reason": null,
+      "evidence": {
+        "amount_difference": 0.0,
+        "date_difference_days": 4.0,
+        "description_similarity": 1.0
+      },
+      "amount": 1200.0,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "ledger-029",
+      "status": "MATCHED",
+      "rule": "FUZZY_DESCRIPTION_MATCH",
+      "confidence": 0.75,
+      "matched_with": "bank-029",
+      "exception_reason": null,
+      "evidence": {
+        "amount_difference": 0.0,
+        "date_difference_days": 4.0,
+        "description_similarity": 1.0
+      },
+      "amount": 1300.0,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "ledger-030",
+      "status": "MATCHED",
+      "rule": "FUZZY_DESCRIPTION_MATCH",
+      "confidence": 0.75,
+      "matched_with": "bank-030",
+      "exception_reason": null,
+      "evidence": {
+        "amount_difference": 0.0,
+        "date_difference_days": 4.0,
+        "description_similarity": 1.0
+      },
+      "amount": 1400.0,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "ledger-031",
+      "status": "MATCHED",
+      "rule": "FUZZY_DESCRIPTION_MATCH",
+      "confidence": 0.75,
+      "matched_with": "bank-031",
+      "exception_reason": null,
+      "evidence": {
+        "amount_difference": 0.0,
+        "date_difference_days": 4.0,
+        "description_similarity": 1.0
+      },
+      "amount": 1500.0,
+      "currency": "INR",
+      "severity": null,
+      "recommended_action": null,
+      "approval_required": false,
+      "stop_condition": null
+    },
+    {
+      "record_id": "ledger-032",
+      "status": "UNMATCHED",
+      "rule": null,
+      "confidence": null,
+      "matched_with": null,
+      "exception_reason": "AMOUNT_MISMATCH",
+      "evidence": {
+        "amounts": [
+          1000.0,
+          1500.0
+        ],
+        "variance": 0.3333
+      },
+      "amount": 1500.0,
+      "currency": "INR",
+      "severity": "HIGH",
+      "recommended_action": "Review source entries and confirm whether a partial settlement or data-entry error occurred",
+      "approval_required": true,
+      "stop_condition": "Do not auto-adjust either source"
+    },
+    {
+      "record_id": "ledger-033",
+      "status": "UNMATCHED",
+      "rule": null,
+      "confidence": null,
+      "matched_with": null,
+      "exception_reason": "CURRENCY_MISMATCH",
+      "evidence": {
+        "candidate_id": "bank-033",
+        "currencies": [
+          "EUR",
+          "USD"
+        ]
+      },
+      "amount": 500.0,
+      "currency": "EUR",
+      "severity": "HIGH",
+      "recommended_action": "Verify FX treatment and source currency configuration",
+      "approval_required": true,
+      "stop_condition": "Do not compare or adjust amounts across currencies"
+    },
+    {
+      "record_id": "ledger-034",
+      "status": "UNMATCHED",
+      "rule": null,
+      "confidence": null,
+      "matched_with": null,
+      "exception_reason": "STALE_TIMESTAMP",
+      "evidence": {
+        "candidate_id": "bank-034"
+      },
+      "amount": 700.0,
+      "currency": "INR",
+      "severity": "MEDIUM",
+      "recommended_action": "Check posting-date lag between the bank and ledger systems",
+      "approval_required": false,
+      "stop_condition": "Do not close the exception until timing is confirmed"
+    },
+    {
+      "record_id": "ledger-035",
+      "status": "UNMATCHED",
+      "rule": null,
+      "confidence": null,
+      "matched_with": null,
+      "exception_reason": "DESCRIPTION_TOO_FUZZY",
+      "evidence": {
+        "candidate_id": "bank-035",
+        "description_similarity": 0.258
+      },
+      "amount": 800.0,
+      "currency": "INR",
+      "severity": "MEDIUM",
+      "recommended_action": "Request manual confirmation of the transaction description",
+      "approval_required": true,
+      "stop_condition": "Do not match on description alone"
+    },
+    {
+      "record_id": "ledger-ambiguous-a",
+      "status": "UNMATCHED",
+      "rule": null,
+      "confidence": null,
+      "matched_with": null,
+      "exception_reason": "AMBIGUOUS_MATCH",
+      "evidence": {
+        "pass": 2,
+        "candidate_count": 2
+      },
+      "amount": 300.0,
+      "currency": "INR",
+      "severity": "HIGH",
+      "recommended_action": "Review candidate records and add a discriminating field",
+      "approval_required": true,
+      "stop_condition": "Do not select a candidate automatically"
+    },
+    {
+      "record_id": "ledger-ambiguous-b",
+      "status": "UNMATCHED",
+      "rule": null,
+      "confidence": null,
+      "matched_with": null,
+      "exception_reason": "AMBIGUOUS_MATCH",
+      "evidence": {
+        "pass": 2,
+        "candidate_count": 2
+      },
+      "amount": 300.0,
+      "currency": "INR",
+      "severity": "HIGH",
+      "recommended_action": "Review candidate records and add a discriminating field",
+      "approval_required": true,
+      "stop_condition": "Do not select a candidate automatically"
+    },
+    {
+      "record_id": "ledger-duplicate",
+      "status": "UNMATCHED",
+      "rule": null,
+      "confidence": null,
+      "matched_with": null,
+      "exception_reason": "DUPLICATE_REFERENCE",
+      "evidence": {
+        "candidate_count": 1,
+        "duplicate_count": 2,
+        "reference_id": "DUP-001"
+      },
+      "amount": 450.0,
+      "currency": "INR",
+      "severity": "HIGH",
+      "recommended_action": "Deduplicate the source records before reconciliation",
+      "approval_required": true,
+      "stop_condition": "Block automatic reconciliation for this reference"
+    }
+  ],
+  "audit_trail": [
+    {
+      "record_id": "bank-001",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "ledger-001",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-001",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-002",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "ledger-002",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-002",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-003",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "ledger-003",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-003",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-004",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "ledger-004",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-004",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-005",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "ledger-005",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-005",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-006",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "ledger-006",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-006",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-007",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "ledger-007",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-007",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-008",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "ledger-008",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-008",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-009",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "ledger-009",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-009",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-010",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "ledger-010",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-010",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-011",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "ledger-011",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-011",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-012",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "ledger-012",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-012",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-013",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "ledger-013",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-013",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-014",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "ledger-014",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-014",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-015",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "ledger-015",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-015",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-016",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "ledger-016",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-016",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-017",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "ledger-017",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-017",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-018",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "ledger-018",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-018",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-019",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "ledger-019",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-019",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-020",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "ledger-020",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-020",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-021",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "ledger-021",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-021",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-022",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "ledger-022",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-022",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-023",
+      "status": "MATCHED",
+      "rule": "AMOUNT_DATE_WINDOW_MATCH",
+      "exception_reason": null,
+      "matched_with": "ledger-023",
+      "confidence": 0.9,
+      "evidence": {
+        "amount_difference": 0.75,
+        "date_difference_days": 1.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-024",
+      "status": "MATCHED",
+      "rule": "AMOUNT_DATE_WINDOW_MATCH",
+      "exception_reason": null,
+      "matched_with": "ledger-024",
+      "confidence": 0.9,
+      "evidence": {
+        "amount_difference": 0.75,
+        "date_difference_days": 1.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-025",
+      "status": "MATCHED",
+      "rule": "AMOUNT_DATE_WINDOW_MATCH",
+      "exception_reason": null,
+      "matched_with": "ledger-025",
+      "confidence": 0.9,
+      "evidence": {
+        "amount_difference": 0.75,
+        "date_difference_days": 1.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-026",
+      "status": "MATCHED",
+      "rule": "AMOUNT_DATE_WINDOW_MATCH",
+      "exception_reason": null,
+      "matched_with": "ledger-026",
+      "confidence": 0.9,
+      "evidence": {
+        "amount_difference": 0.75,
+        "date_difference_days": 1.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-027",
+      "status": "MATCHED",
+      "rule": "AMOUNT_DATE_WINDOW_MATCH",
+      "exception_reason": null,
+      "matched_with": "ledger-027",
+      "confidence": 0.9,
+      "evidence": {
+        "amount_difference": 0.75,
+        "date_difference_days": 1.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-028",
+      "status": "MATCHED",
+      "rule": "FUZZY_DESCRIPTION_MATCH",
+      "exception_reason": null,
+      "matched_with": "ledger-028",
+      "confidence": 0.75,
+      "evidence": {
+        "amount_difference": 0.0,
+        "date_difference_days": 4.0,
+        "description_similarity": 1.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-029",
+      "status": "MATCHED",
+      "rule": "FUZZY_DESCRIPTION_MATCH",
+      "exception_reason": null,
+      "matched_with": "ledger-029",
+      "confidence": 0.75,
+      "evidence": {
+        "amount_difference": 0.0,
+        "date_difference_days": 4.0,
+        "description_similarity": 1.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-030",
+      "status": "MATCHED",
+      "rule": "FUZZY_DESCRIPTION_MATCH",
+      "exception_reason": null,
+      "matched_with": "ledger-030",
+      "confidence": 0.75,
+      "evidence": {
+        "amount_difference": 0.0,
+        "date_difference_days": 4.0,
+        "description_similarity": 1.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-031",
+      "status": "MATCHED",
+      "rule": "FUZZY_DESCRIPTION_MATCH",
+      "exception_reason": null,
+      "matched_with": "ledger-031",
+      "confidence": 0.75,
+      "evidence": {
+        "amount_difference": 0.0,
+        "date_difference_days": 4.0,
+        "description_similarity": 1.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-032",
+      "status": "UNMATCHED",
+      "rule": null,
+      "exception_reason": "AMOUNT_MISMATCH",
+      "matched_with": null,
+      "confidence": null,
+      "evidence": {
+        "amounts": [
+          1000.0,
+          1500.0
+        ],
+        "variance": 0.3333
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-033",
+      "status": "UNMATCHED",
+      "rule": null,
+      "exception_reason": "CURRENCY_MISMATCH",
+      "matched_with": null,
+      "confidence": null,
+      "evidence": {
+        "candidate_id": "ledger-033",
+        "currencies": [
+          "USD",
+          "EUR"
+        ]
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-034",
+      "status": "UNMATCHED",
+      "rule": null,
+      "exception_reason": "STALE_TIMESTAMP",
+      "matched_with": null,
+      "confidence": null,
+      "evidence": {
+        "candidate_id": "ledger-034"
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-035",
+      "status": "UNMATCHED",
+      "rule": null,
+      "exception_reason": "DESCRIPTION_TOO_FUZZY",
+      "matched_with": null,
+      "confidence": null,
+      "evidence": {
+        "candidate_id": "ledger-035",
+        "description_similarity": 0.258
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-ambiguous",
+      "status": "UNMATCHED",
+      "rule": null,
+      "exception_reason": "AMBIGUOUS_MATCH",
+      "matched_with": null,
+      "confidence": null,
+      "evidence": {
+        "pass": 2,
+        "candidate_count": 2
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-duplicate-a",
+      "status": "UNMATCHED",
+      "rule": null,
+      "exception_reason": "DUPLICATE_REFERENCE",
+      "matched_with": null,
+      "confidence": null,
+      "evidence": {
+        "candidate_count": 1,
+        "duplicate_count": 2,
+        "reference_id": "DUP-001"
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-duplicate-b",
+      "status": "UNMATCHED",
+      "rule": null,
+      "exception_reason": "DUPLICATE_REFERENCE",
+      "matched_with": null,
+      "confidence": null,
+      "evidence": {
+        "candidate_count": 1,
+        "duplicate_count": 2,
+        "reference_id": "DUP-001"
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "bank-missing",
+      "status": "UNMATCHED",
+      "rule": null,
+      "exception_reason": "MISSING_COUNTERPART",
+      "matched_with": null,
+      "confidence": null,
+      "evidence": {
+        "closest_candidate_id": "ledger-035"
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-001",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "bank-001",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-001",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-002",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "bank-002",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-002",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-003",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "bank-003",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-003",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-004",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "bank-004",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-004",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-005",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "bank-005",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-005",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-006",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "bank-006",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-006",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-007",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "bank-007",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-007",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-008",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "bank-008",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-008",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-009",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "bank-009",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-009",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-010",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "bank-010",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-010",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-011",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "bank-011",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-011",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-012",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "bank-012",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-012",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-013",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "bank-013",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-013",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-014",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "bank-014",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-014",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-015",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "bank-015",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-015",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-016",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "bank-016",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-016",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-017",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "bank-017",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-017",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-018",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "bank-018",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-018",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-019",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "bank-019",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-019",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-020",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "bank-020",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-020",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-021",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "bank-021",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-021",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-022",
+      "status": "MATCHED",
+      "rule": "EXACT_REFERENCE_MATCH",
+      "exception_reason": null,
+      "matched_with": "bank-022",
+      "confidence": 1.0,
+      "evidence": {
+        "reference_id": "INV-022",
+        "amount_variance": 0.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-023",
+      "status": "MATCHED",
+      "rule": "AMOUNT_DATE_WINDOW_MATCH",
+      "exception_reason": null,
+      "matched_with": "bank-023",
+      "confidence": 0.9,
+      "evidence": {
+        "amount_difference": 0.75,
+        "date_difference_days": 1.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-024",
+      "status": "MATCHED",
+      "rule": "AMOUNT_DATE_WINDOW_MATCH",
+      "exception_reason": null,
+      "matched_with": "bank-024",
+      "confidence": 0.9,
+      "evidence": {
+        "amount_difference": 0.75,
+        "date_difference_days": 1.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-025",
+      "status": "MATCHED",
+      "rule": "AMOUNT_DATE_WINDOW_MATCH",
+      "exception_reason": null,
+      "matched_with": "bank-025",
+      "confidence": 0.9,
+      "evidence": {
+        "amount_difference": 0.75,
+        "date_difference_days": 1.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-026",
+      "status": "MATCHED",
+      "rule": "AMOUNT_DATE_WINDOW_MATCH",
+      "exception_reason": null,
+      "matched_with": "bank-026",
+      "confidence": 0.9,
+      "evidence": {
+        "amount_difference": 0.75,
+        "date_difference_days": 1.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-027",
+      "status": "MATCHED",
+      "rule": "AMOUNT_DATE_WINDOW_MATCH",
+      "exception_reason": null,
+      "matched_with": "bank-027",
+      "confidence": 0.9,
+      "evidence": {
+        "amount_difference": 0.75,
+        "date_difference_days": 1.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-028",
+      "status": "MATCHED",
+      "rule": "FUZZY_DESCRIPTION_MATCH",
+      "exception_reason": null,
+      "matched_with": "bank-028",
+      "confidence": 0.75,
+      "evidence": {
+        "amount_difference": 0.0,
+        "date_difference_days": 4.0,
+        "description_similarity": 1.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-029",
+      "status": "MATCHED",
+      "rule": "FUZZY_DESCRIPTION_MATCH",
+      "exception_reason": null,
+      "matched_with": "bank-029",
+      "confidence": 0.75,
+      "evidence": {
+        "amount_difference": 0.0,
+        "date_difference_days": 4.0,
+        "description_similarity": 1.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-030",
+      "status": "MATCHED",
+      "rule": "FUZZY_DESCRIPTION_MATCH",
+      "exception_reason": null,
+      "matched_with": "bank-030",
+      "confidence": 0.75,
+      "evidence": {
+        "amount_difference": 0.0,
+        "date_difference_days": 4.0,
+        "description_similarity": 1.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-031",
+      "status": "MATCHED",
+      "rule": "FUZZY_DESCRIPTION_MATCH",
+      "exception_reason": null,
+      "matched_with": "bank-031",
+      "confidence": 0.75,
+      "evidence": {
+        "amount_difference": 0.0,
+        "date_difference_days": 4.0,
+        "description_similarity": 1.0
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-032",
+      "status": "UNMATCHED",
+      "rule": null,
+      "exception_reason": "AMOUNT_MISMATCH",
+      "matched_with": null,
+      "confidence": null,
+      "evidence": {
+        "amounts": [
+          1000.0,
+          1500.0
+        ],
+        "variance": 0.3333
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-033",
+      "status": "UNMATCHED",
+      "rule": null,
+      "exception_reason": "CURRENCY_MISMATCH",
+      "matched_with": null,
+      "confidence": null,
+      "evidence": {
+        "candidate_id": "bank-033",
+        "currencies": [
+          "EUR",
+          "USD"
+        ]
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-034",
+      "status": "UNMATCHED",
+      "rule": null,
+      "exception_reason": "STALE_TIMESTAMP",
+      "matched_with": null,
+      "confidence": null,
+      "evidence": {
+        "candidate_id": "bank-034"
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-035",
+      "status": "UNMATCHED",
+      "rule": null,
+      "exception_reason": "DESCRIPTION_TOO_FUZZY",
+      "matched_with": null,
+      "confidence": null,
+      "evidence": {
+        "candidate_id": "bank-035",
+        "description_similarity": 0.258
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-ambiguous-a",
+      "status": "UNMATCHED",
+      "rule": null,
+      "exception_reason": "AMBIGUOUS_MATCH",
+      "matched_with": null,
+      "confidence": null,
+      "evidence": {
+        "pass": 2,
+        "candidate_count": 2
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-ambiguous-b",
+      "status": "UNMATCHED",
+      "rule": null,
+      "exception_reason": "AMBIGUOUS_MATCH",
+      "matched_with": null,
+      "confidence": null,
+      "evidence": {
+        "pass": 2,
+        "candidate_count": 2
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    },
+    {
+      "record_id": "ledger-duplicate",
+      "status": "UNMATCHED",
+      "rule": null,
+      "exception_reason": "DUPLICATE_REFERENCE",
+      "matched_with": null,
+      "confidence": null,
+      "evidence": {
+        "candidate_count": 1,
+        "duplicate_count": 2,
+        "reference_id": "DUP-001"
+      },
+      "schema_version": 2,
+      "rule_version": "2.0",
+      "normalized_input_hash": "03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c",
+      "raw_input_hash": "b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a"
+    }
+  ]
+}

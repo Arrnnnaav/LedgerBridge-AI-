@@ -1,0 +1,464 @@
+[
+  {
+    "record_id": "bank-001",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ledger-001"
+  },
+  {
+    "record_id": "ledger-001",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "bank-001"
+  },
+  {
+    "record_id": "bank-002",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ledger-002"
+  },
+  {
+    "record_id": "ledger-002",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "bank-002"
+  },
+  {
+    "record_id": "bank-003",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ledger-003"
+  },
+  {
+    "record_id": "ledger-003",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "bank-003"
+  },
+  {
+    "record_id": "bank-004",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ledger-004"
+  },
+  {
+    "record_id": "ledger-004",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "bank-004"
+  },
+  {
+    "record_id": "bank-005",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ledger-005"
+  },
+  {
+    "record_id": "ledger-005",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "bank-005"
+  },
+  {
+    "record_id": "bank-006",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ledger-006"
+  },
+  {
+    "record_id": "ledger-006",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "bank-006"
+  },
+  {
+    "record_id": "bank-007",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ledger-007"
+  },
+  {
+    "record_id": "ledger-007",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "bank-007"
+  },
+  {
+    "record_id": "bank-008",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ledger-008"
+  },
+  {
+    "record_id": "ledger-008",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "bank-008"
+  },
+  {
+    "record_id": "bank-009",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ledger-009"
+  },
+  {
+    "record_id": "ledger-009",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "bank-009"
+  },
+  {
+    "record_id": "bank-010",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ledger-010"
+  },
+  {
+    "record_id": "ledger-010",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "bank-010"
+  },
+  {
+    "record_id": "bank-011",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ledger-011"
+  },
+  {
+    "record_id": "ledger-011",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "bank-011"
+  },
+  {
+    "record_id": "bank-012",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ledger-012"
+  },
+  {
+    "record_id": "ledger-012",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "bank-012"
+  },
+  {
+    "record_id": "bank-013",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ledger-013"
+  },
+  {
+    "record_id": "ledger-013",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "bank-013"
+  },
+  {
+    "record_id": "bank-014",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ledger-014"
+  },
+  {
+    "record_id": "ledger-014",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "bank-014"
+  },
+  {
+    "record_id": "bank-015",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ledger-015"
+  },
+  {
+    "record_id": "ledger-015",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "bank-015"
+  },
+  {
+    "record_id": "bank-016",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ledger-016"
+  },
+  {
+    "record_id": "ledger-016",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "bank-016"
+  },
+  {
+    "record_id": "bank-017",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ledger-017"
+  },
+  {
+    "record_id": "ledger-017",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "bank-017"
+  },
+  {
+    "record_id": "bank-018",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ledger-018"
+  },
+  {
+    "record_id": "ledger-018",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "bank-018"
+  },
+  {
+    "record_id": "bank-019",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ledger-019"
+  },
+  {
+    "record_id": "ledger-019",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "bank-019"
+  },
+  {
+    "record_id": "bank-020",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ledger-020"
+  },
+  {
+    "record_id": "ledger-020",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "bank-020"
+  },
+  {
+    "record_id": "bank-021",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ledger-021"
+  },
+  {
+    "record_id": "ledger-021",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "bank-021"
+  },
+  {
+    "record_id": "bank-022",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ledger-022"
+  },
+  {
+    "record_id": "ledger-022",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "bank-022"
+  },
+  {
+    "record_id": "bank-023",
+    "expected_status": "MATCHED",
+    "expected_label": "AMOUNT_DATE_WINDOW_MATCH",
+    "expected_counterpart": "ledger-023"
+  },
+  {
+    "record_id": "ledger-023",
+    "expected_status": "MATCHED",
+    "expected_label": "AMOUNT_DATE_WINDOW_MATCH",
+    "expected_counterpart": "bank-023"
+  },
+  {
+    "record_id": "bank-024",
+    "expected_status": "MATCHED",
+    "expected_label": "AMOUNT_DATE_WINDOW_MATCH",
+    "expected_counterpart": "ledger-024"
+  },
+  {
+    "record_id": "ledger-024",
+    "expected_status": "MATCHED",
+    "expected_label": "AMOUNT_DATE_WINDOW_MATCH",
+    "expected_counterpart": "bank-024"
+  },
+  {
+    "record_id": "bank-025",
+    "expected_status": "MATCHED",
+    "expected_label": "AMOUNT_DATE_WINDOW_MATCH",
+    "expected_counterpart": "ledger-025"
+  },
+  {
+    "record_id": "ledger-025",
+    "expected_status": "MATCHED",
+    "expected_label": "AMOUNT_DATE_WINDOW_MATCH",
+    "expected_counterpart": "bank-025"
+  },
+  {
+    "record_id": "bank-026",
+    "expected_status": "MATCHED",
+    "expected_label": "AMOUNT_DATE_WINDOW_MATCH",
+    "expected_counterpart": "ledger-026"
+  },
+  {
+    "record_id": "ledger-026",
+    "expected_status": "MATCHED",
+    "expected_label": "AMOUNT_DATE_WINDOW_MATCH",
+    "expected_counterpart": "bank-026"
+  },
+  {
+    "record_id": "bank-027",
+    "expected_status": "MATCHED",
+    "expected_label": "AMOUNT_DATE_WINDOW_MATCH",
+    "expected_counterpart": "ledger-027"
+  },
+  {
+    "record_id": "ledger-027",
+    "expected_status": "MATCHED",
+    "expected_label": "AMOUNT_DATE_WINDOW_MATCH",
+    "expected_counterpart": "bank-027"
+  },
+  {
+    "record_id": "bank-028",
+    "expected_status": "MATCHED",
+    "expected_label": "FUZZY_DESCRIPTION_MATCH",
+    "expected_counterpart": "ledger-028"
+  },
+  {
+    "record_id": "ledger-028",
+    "expected_status": "MATCHED",
+    "expected_label": "FUZZY_DESCRIPTION_MATCH",
+    "expected_counterpart": "bank-028"
+  },
+  {
+    "record_id": "bank-029",
+    "expected_status": "MATCHED",
+    "expected_label": "FUZZY_DESCRIPTION_MATCH",
+    "expected_counterpart": "ledger-029"
+  },
+  {
+    "record_id": "ledger-029",
+    "expected_status": "MATCHED",
+    "expected_label": "FUZZY_DESCRIPTION_MATCH",
+    "expected_counterpart": "bank-029"
+  },
+  {
+    "record_id": "bank-030",
+    "expected_status": "MATCHED",
+    "expected_label": "FUZZY_DESCRIPTION_MATCH",
+    "expected_counterpart": "ledger-030"
+  },
+  {
+    "record_id": "ledger-030",
+    "expected_status": "MATCHED",
+    "expected_label": "FUZZY_DESCRIPTION_MATCH",
+    "expected_counterpart": "bank-030"
+  },
+  {
+    "record_id": "bank-031",
+    "expected_status": "MATCHED",
+    "expected_label": "FUZZY_DESCRIPTION_MATCH",
+    "expected_counterpart": "ledger-031"
+  },
+  {
+    "record_id": "ledger-031",
+    "expected_status": "MATCHED",
+    "expected_label": "FUZZY_DESCRIPTION_MATCH",
+    "expected_counterpart": "bank-031"
+  },
+  {
+    "record_id": "bank-032",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMOUNT_MISMATCH",
+    "expected_counterpart": "ledger-032"
+  },
+  {
+    "record_id": "ledger-032",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMOUNT_MISMATCH",
+    "expected_counterpart": "bank-032"
+  },
+  {
+    "record_id": "bank-033",
+    "expected_status": "UNMATCHED",
+    "expected_label": "CURRENCY_MISMATCH",
+    "expected_counterpart": "ledger-033"
+  },
+  {
+    "record_id": "ledger-033",
+    "expected_status": "UNMATCHED",
+    "expected_label": "CURRENCY_MISMATCH",
+    "expected_counterpart": "bank-033"
+  },
+  {
+    "record_id": "bank-034",
+    "expected_status": "UNMATCHED",
+    "expected_label": "STALE_TIMESTAMP",
+    "expected_counterpart": "ledger-034"
+  },
+  {
+    "record_id": "ledger-034",
+    "expected_status": "UNMATCHED",
+    "expected_label": "STALE_TIMESTAMP",
+    "expected_counterpart": "bank-034"
+  },
+  {
+    "record_id": "bank-035",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DESCRIPTION_TOO_FUZZY",
+    "expected_counterpart": "ledger-035"
+  },
+  {
+    "record_id": "ledger-035",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DESCRIPTION_TOO_FUZZY",
+    "expected_counterpart": "bank-035"
+  },
+  {
+    "record_id": "ledger-ambiguous-a",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMBIGUOUS_MATCH",
+    "expected_counterpart": "bank-ambiguous"
+  },
+  {
+    "record_id": "ledger-ambiguous-b",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMBIGUOUS_MATCH",
+    "expected_counterpart": "bank-ambiguous"
+  },
+  {
+    "record_id": "bank-ambiguous",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMBIGUOUS_MATCH",
+    "expected_counterpart": null
+  },
+  {
+    "record_id": "bank-duplicate-a",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DUPLICATE_REFERENCE",
+    "expected_counterpart": null
+  },
+  {
+    "record_id": "bank-duplicate-b",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DUPLICATE_REFERENCE",
+    "expected_counterpart": null
+  },
+  {
+    "record_id": "ledger-duplicate",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DUPLICATE_REFERENCE",
+    "expected_counterpart": null
+  },
+  {
+    "record_id": "bank-missing",
+    "expected_status": "UNMATCHED",
+    "expected_label": "MISSING_COUNTERPART",
+    "expected_counterpart": null
+  }
+]

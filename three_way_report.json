@@ -1,0 +1,490 @@
+{
+  "razorpay_ledger": {
+    "run_metadata": {
+      "seed": 42,
+      "record_count": 10,
+      "run_id": "run-acbe29132f8a3d3b",
+      "rule_version": "2.0",
+      "schema_version": 2,
+      "normalized_input_hash": "acbe29132f8a3d3b35a8242bff0c1e7d7b497b8599a0155629510a0ac28c70ae",
+      "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+      "engine_hash": "28f5ab04ab745d7e58370f091740b12dd23c5a80a39aee1c9795b9823a7de8f8",
+      "source_pair": [
+        "razorpay",
+        "ledger"
+      ]
+    },
+    "summary": {
+      "schema_version": 2,
+      "total_records": 10,
+      "eligible_records": 10,
+      "data_quality_rejects": 0,
+      "matched_pairs": 1,
+      "matched_records": 2,
+      "unmatched_records": 8,
+      "record_match_rate": 0.2,
+      "pair_match_rate": 1.0,
+      "matches_by_rule": {
+        "EXACT_REFERENCE_MATCH": 1,
+        "AMOUNT_DATE_WINDOW_MATCH": 0,
+        "FUZZY_DESCRIPTION_MATCH": 0
+      },
+      "monetary_metrics": {
+        "INR": {
+          "gross_record_value": "8050.00",
+          "matched_record_value": "2400.00",
+          "unresolved_record_value": "5650.00",
+          "record_value_coverage_rate": 0.2981,
+          "bank_gross_value": "6850.00",
+          "bank_matched_value": "1200.00",
+          "economic_cash_coverage_rate": 0.1752
+        }
+      },
+      "processing_time_ms": 0.201
+    },
+    "exception_breakdown": {
+      "MISSING_COUNTERPART": 8,
+      "AMOUNT_MISMATCH": 0,
+      "DUPLICATE_REFERENCE": 0,
+      "AMBIGUOUS_MATCH": 0,
+      "CURRENCY_MISMATCH": 0,
+      "STALE_TIMESTAMP": 0,
+      "DESCRIPTION_TOO_FUZZY": 0,
+      "DATA_FORMAT_ERROR": 0
+    },
+    "decisions": [
+      {
+        "record_id": "rp-inv-001",
+        "status": "MATCHED",
+        "rule": "EXACT_REFERENCE_MATCH",
+        "confidence": 1.0,
+        "matched_with": "l-inv-001",
+        "exception_reason": null,
+        "evidence": {
+          "reference_id": "RP-INV-001",
+          "amount_variance": 0.0
+        },
+        "amount": 1200.0,
+        "currency": "INR",
+        "severity": null,
+        "recommended_action": null,
+        "approval_required": false,
+        "stop_condition": null
+      },
+      {
+        "record_id": "rp-002-0",
+        "status": "UNMATCHED",
+        "rule": null,
+        "confidence": null,
+        "matched_with": null,
+        "exception_reason": "MISSING_COUNTERPART",
+        "evidence": {},
+        "amount": 500.0,
+        "currency": "INR",
+        "severity": "LOW",
+        "recommended_action": "Check settlement timing and confirm the counterpart exists in the other source",
+        "approval_required": false,
+        "stop_condition": "Do not create a ledger entry automatically"
+      },
+      {
+        "record_id": "rp-002-1",
+        "status": "UNMATCHED",
+        "rule": null,
+        "confidence": null,
+        "matched_with": null,
+        "exception_reason": "MISSING_COUNTERPART",
+        "evidence": {},
+        "amount": 500.0,
+        "currency": "INR",
+        "severity": "LOW",
+        "recommended_action": "Check settlement timing and confirm the counterpart exists in the other source",
+        "approval_required": false,
+        "stop_condition": "Do not create a ledger entry automatically"
+      },
+      {
+        "record_id": "rp-002-2",
+        "status": "UNMATCHED",
+        "rule": null,
+        "confidence": null,
+        "matched_with": null,
+        "exception_reason": "MISSING_COUNTERPART",
+        "evidence": {},
+        "amount": 500.0,
+        "currency": "INR",
+        "severity": "LOW",
+        "recommended_action": "Check settlement timing and confirm the counterpart exists in the other source",
+        "approval_required": false,
+        "stop_condition": "Do not create a ledger entry automatically"
+      },
+      {
+        "record_id": "rp-003-0",
+        "status": "UNMATCHED",
+        "rule": null,
+        "confidence": null,
+        "matched_with": null,
+        "exception_reason": "MISSING_COUNTERPART",
+        "evidence": {},
+        "amount": 900.0,
+        "currency": "INR",
+        "severity": "LOW",
+        "recommended_action": "Check settlement timing and confirm the counterpart exists in the other source",
+        "approval_required": false,
+        "stop_condition": "Do not create a ledger entry automatically"
+      },
+      {
+        "record_id": "rp-003-1",
+        "status": "UNMATCHED",
+        "rule": null,
+        "confidence": null,
+        "matched_with": null,
+        "exception_reason": "MISSING_COUNTERPART",
+        "evidence": {},
+        "amount": 900.0,
+        "currency": "INR",
+        "severity": "LOW",
+        "recommended_action": "Check settlement timing and confirm the counterpart exists in the other source",
+        "approval_required": false,
+        "stop_condition": "Do not create a ledger entry automatically"
+      },
+      {
+        "record_id": "rp-004",
+        "status": "UNMATCHED",
+        "rule": null,
+        "confidence": null,
+        "matched_with": null,
+        "exception_reason": "MISSING_COUNTERPART",
+        "evidence": {},
+        "amount": 1000.0,
+        "currency": "INR",
+        "severity": "LOW",
+        "recommended_action": "Check settlement timing and confirm the counterpart exists in the other source",
+        "approval_required": false,
+        "stop_condition": "Do not create a ledger entry automatically"
+      },
+      {
+        "record_id": "rp-005",
+        "status": "UNMATCHED",
+        "rule": null,
+        "confidence": null,
+        "matched_with": null,
+        "exception_reason": "MISSING_COUNTERPART",
+        "evidence": {},
+        "amount": 750.0,
+        "currency": "INR",
+        "severity": "LOW",
+        "recommended_action": "Check settlement timing and confirm the counterpart exists in the other source",
+        "approval_required": false,
+        "stop_condition": "Do not create a ledger entry automatically"
+      },
+      {
+        "record_id": "rp-006",
+        "status": "UNMATCHED",
+        "rule": null,
+        "confidence": null,
+        "matched_with": null,
+        "exception_reason": "MISSING_COUNTERPART",
+        "evidence": {},
+        "amount": 600.0,
+        "currency": "INR",
+        "severity": "LOW",
+        "recommended_action": "Check settlement timing and confirm the counterpart exists in the other source",
+        "approval_required": false,
+        "stop_condition": "Do not create a ledger entry automatically"
+      },
+      {
+        "record_id": "l-inv-001",
+        "status": "MATCHED",
+        "rule": "EXACT_REFERENCE_MATCH",
+        "confidence": 1.0,
+        "matched_with": "rp-inv-001",
+        "exception_reason": null,
+        "evidence": {
+          "reference_id": "RP-INV-001",
+          "amount_variance": 0.0
+        },
+        "amount": 1200.0,
+        "currency": "INR",
+        "severity": null,
+        "recommended_action": null,
+        "approval_required": false,
+        "stop_condition": null
+      }
+    ],
+    "audit_trail": [
+      {
+        "record_id": "rp-inv-001",
+        "status": "MATCHED",
+        "rule": "EXACT_REFERENCE_MATCH",
+        "exception_reason": null,
+        "matched_with": "l-inv-001",
+        "confidence": 1.0,
+        "evidence": {
+          "reference_id": "RP-INV-001",
+          "amount_variance": 0.0
+        },
+        "schema_version": 2,
+        "rule_version": "2.0",
+        "normalized_input_hash": "acbe29132f8a3d3b35a8242bff0c1e7d7b497b8599a0155629510a0ac28c70ae",
+        "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+        "engine_hash": "28f5ab04ab745d7e58370f091740b12dd23c5a80a39aee1c9795b9823a7de8f8"
+      },
+      {
+        "record_id": "rp-002-0",
+        "status": "UNMATCHED",
+        "rule": null,
+        "exception_reason": "MISSING_COUNTERPART",
+        "matched_with": null,
+        "confidence": null,
+        "evidence": {},
+        "schema_version": 2,
+        "rule_version": "2.0",
+        "normalized_input_hash": "acbe29132f8a3d3b35a8242bff0c1e7d7b497b8599a0155629510a0ac28c70ae",
+        "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+        "engine_hash": "28f5ab04ab745d7e58370f091740b12dd23c5a80a39aee1c9795b9823a7de8f8"
+      },
+      {
+        "record_id": "rp-002-1",
+        "status": "UNMATCHED",
+        "rule": null,
+        "exception_reason": "MISSING_COUNTERPART",
+        "matched_with": null,
+        "confidence": null,
+        "evidence": {},
+        "schema_version": 2,
+        "rule_version": "2.0",
+        "normalized_input_hash": "acbe29132f8a3d3b35a8242bff0c1e7d7b497b8599a0155629510a0ac28c70ae",
+        "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+        "engine_hash": "28f5ab04ab745d7e58370f091740b12dd23c5a80a39aee1c9795b9823a7de8f8"
+      },
+      {
+        "record_id": "rp-002-2",
+        "status": "UNMATCHED",
+        "rule": null,
+        "exception_reason": "MISSING_COUNTERPART",
+        "matched_with": null,
+        "confidence": null,
+        "evidence": {},
+        "schema_version": 2,
+        "rule_version": "2.0",
+        "normalized_input_hash": "acbe29132f8a3d3b35a8242bff0c1e7d7b497b8599a0155629510a0ac28c70ae",
+        "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+        "engine_hash": "28f5ab04ab745d7e58370f091740b12dd23c5a80a39aee1c9795b9823a7de8f8"
+      },
+      {
+        "record_id": "rp-003-0",
+        "status": "UNMATCHED",
+        "rule": null,
+        "exception_reason": "MISSING_COUNTERPART",
+        "matched_with": null,
+        "confidence": null,
+        "evidence": {},
+        "schema_version": 2,
+        "rule_version": "2.0",
+        "normalized_input_hash": "acbe29132f8a3d3b35a8242bff0c1e7d7b497b8599a0155629510a0ac28c70ae",
+        "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+        "engine_hash": "28f5ab04ab745d7e58370f091740b12dd23c5a80a39aee1c9795b9823a7de8f8"
+      },
+      {
+        "record_id": "rp-003-1",
+        "status": "UNMATCHED",
+        "rule": null,
+        "exception_reason": "MISSING_COUNTERPART",
+        "matched_with": null,
+        "confidence": null,
+        "evidence": {},
+        "schema_version": 2,
+        "rule_version": "2.0",
+        "normalized_input_hash": "acbe29132f8a3d3b35a8242bff0c1e7d7b497b8599a0155629510a0ac28c70ae",
+        "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+        "engine_hash": "28f5ab04ab745d7e58370f091740b12dd23c5a80a39aee1c9795b9823a7de8f8"
+      },
+      {
+        "record_id": "rp-004",
+        "status": "UNMATCHED",
+        "rule": null,
+        "exception_reason": "MISSING_COUNTERPART",
+        "matched_with": null,
+        "confidence": null,
+        "evidence": {},
+        "schema_version": 2,
+        "rule_version": "2.0",
+        "normalized_input_hash": "acbe29132f8a3d3b35a8242bff0c1e7d7b497b8599a0155629510a0ac28c70ae",
+        "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+        "engine_hash": "28f5ab04ab745d7e58370f091740b12dd23c5a80a39aee1c9795b9823a7de8f8"
+      },
+      {
+        "record_id": "rp-005",
+        "status": "UNMATCHED",
+        "rule": null,
+        "exception_reason": "MISSING_COUNTERPART",
+        "matched_with": null,
+        "confidence": null,
+        "evidence": {},
+        "schema_version": 2,
+        "rule_version": "2.0",
+        "normalized_input_hash": "acbe29132f8a3d3b35a8242bff0c1e7d7b497b8599a0155629510a0ac28c70ae",
+        "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+        "engine_hash": "28f5ab04ab745d7e58370f091740b12dd23c5a80a39aee1c9795b9823a7de8f8"
+      },
+      {
+        "record_id": "rp-006",
+        "status": "UNMATCHED",
+        "rule": null,
+        "exception_reason": "MISSING_COUNTERPART",
+        "matched_with": null,
+        "confidence": null,
+        "evidence": {},
+        "schema_version": 2,
+        "rule_version": "2.0",
+        "normalized_input_hash": "acbe29132f8a3d3b35a8242bff0c1e7d7b497b8599a0155629510a0ac28c70ae",
+        "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+        "engine_hash": "28f5ab04ab745d7e58370f091740b12dd23c5a80a39aee1c9795b9823a7de8f8"
+      },
+      {
+        "record_id": "l-inv-001",
+        "status": "MATCHED",
+        "rule": "EXACT_REFERENCE_MATCH",
+        "exception_reason": null,
+        "matched_with": "rp-inv-001",
+        "confidence": 1.0,
+        "evidence": {
+          "reference_id": "RP-INV-001",
+          "amount_variance": 0.0
+        },
+        "schema_version": 2,
+        "rule_version": "2.0",
+        "normalized_input_hash": "acbe29132f8a3d3b35a8242bff0c1e7d7b497b8599a0155629510a0ac28c70ae",
+        "config_hash": "577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c",
+        "engine_hash": "28f5ab04ab745d7e58370f091740b12dd23c5a80a39aee1c9795b9823a7de8f8"
+      }
+    ]
+  },
+  "batch_links": [
+    {
+      "relationship_type": "MANY_TO_ONE",
+      "left_ids": [
+        "rp-inv-001"
+      ],
+      "right_ids": [],
+      "status": "UNMATCHED",
+      "rule": null,
+      "exception_reason": "PAYOUT_MISSING",
+      "evidence": {
+        "payout_id": "PAY-001",
+        "batch_total": "1200.00",
+        "severity": "LOW",
+        "recommended_action": "Check payout timing and confirm the bank credit exists for this batch",
+        "approval_required": false,
+        "stop_condition": "Do not create a bank entry automatically"
+      }
+    },
+    {
+      "relationship_type": "MANY_TO_ONE",
+      "left_ids": [
+        "rp-002-0",
+        "rp-002-1",
+        "rp-002-2"
+      ],
+      "right_ids": [
+        "bank-002"
+      ],
+      "status": "MATCHED",
+      "rule": "SETTLEMENT_BATCH_MATCH",
+      "exception_reason": null,
+      "evidence": {
+        "match_path": "reference",
+        "payout_id": "PAY-002",
+        "batch_total": "1500.00",
+        "bank_amount": "1500.0"
+      }
+    },
+    {
+      "relationship_type": "MANY_TO_ONE",
+      "left_ids": [
+        "rp-003-0",
+        "rp-003-1"
+      ],
+      "right_ids": [
+        "bank-003"
+      ],
+      "status": "MATCHED",
+      "rule": "SETTLEMENT_BATCH_MATCH",
+      "exception_reason": null,
+      "evidence": {
+        "match_path": "amount_date",
+        "payout_id": "PAY-003",
+        "batch_total": "1800.00",
+        "bank_amount": "1800.0"
+      }
+    },
+    {
+      "relationship_type": "MANY_TO_ONE",
+      "left_ids": [
+        "rp-004"
+      ],
+      "right_ids": [],
+      "status": "UNMATCHED",
+      "rule": null,
+      "exception_reason": "PAYOUT_AMOUNT_MISMATCH",
+      "evidence": {
+        "pass": "reference",
+        "payout_id": "PAY-004",
+        "batch_total": "1000.00",
+        "bank_amount": "400.0",
+        "variance": "600.00",
+        "severity": "HIGH",
+        "recommended_action": "Review settlement fees/adjustments between the batch total and the bank credit",
+        "approval_required": true,
+        "stop_condition": "Do not auto-adjust either side"
+      }
+    },
+    {
+      "relationship_type": "MANY_TO_ONE",
+      "left_ids": [
+        "rp-005"
+      ],
+      "right_ids": [],
+      "status": "UNMATCHED",
+      "rule": null,
+      "exception_reason": "PAYOUT_MISSING",
+      "evidence": {
+        "payout_id": "PAY-005",
+        "batch_total": "750.00",
+        "severity": "LOW",
+        "recommended_action": "Check payout timing and confirm the bank credit exists for this batch",
+        "approval_required": false,
+        "stop_condition": "Do not create a bank entry automatically"
+      }
+    },
+    {
+      "relationship_type": "MANY_TO_ONE",
+      "left_ids": [
+        "rp-006"
+      ],
+      "right_ids": [],
+      "status": "UNMATCHED",
+      "rule": null,
+      "exception_reason": "PAYOUT_AMBIGUOUS",
+      "evidence": {
+        "pass": "reference",
+        "candidate_count": 2,
+        "payout_id": "PAY-006",
+        "batch_total": "600.00",
+        "severity": "HIGH",
+        "recommended_action": "Review candidate bank credits and add a discriminating reference",
+        "approval_required": true,
+        "stop_condition": "Do not select a candidate automatically"
+      }
+    }
+  ],
+  "batch_summary": {
+    "total_batches": 6,
+    "matched_batches": 2,
+    "unmatched_batches": 4,
+    "exception_breakdown": {
+      "PAYOUT_MISSING": 2,
+      "PAYOUT_AMOUNT_MISMATCH": 1,
+      "PAYOUT_AMBIGUOUS": 1
+    }
+  }
+}

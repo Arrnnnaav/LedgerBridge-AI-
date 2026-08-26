@@ -1,0 +1,50 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>AI Finance Controller — Reconciliation Dashboard</title>
+<style>
+body { font-family: -apple-system, Segoe UI, sans-serif; margin: 2rem; color: #1a1a1a; background: #fafafa; }
+h1 { font-size: 1.4rem; } h2 { font-size: 1.1rem; margin-top: 2rem; }
+table { border-collapse: collapse; width: 100%; margin-top: 0.5rem; }
+td, th { border: 1px solid #ddd; padding: 4px 8px; text-align: left; font-size: 0.9rem; }
+.bar-row { display: grid; grid-template-columns: 220px 1fr 50px; align-items: center; gap: 8px; margin: 4px 0; }
+.bar-track { background: #eee; }
+.kpi { display: inline-block; margin-right: 2rem; }
+.kpi b { display: block; font-size: 1.3rem; }
+.narration-source { font-size: 0.8rem; color: #666; }
+.meta { font-size: 0.75rem; color: #888; word-break: break-all; }
+</style></head>
+<body>
+<h1>AI Finance Controller — Reconciliation Dashboard</h1>
+<div>
+  <div class="kpi"><b>80.5%</b>record match rate</div>
+  <div class="kpi"><b>81.6%</b>pair match rate</div>
+  <div class="kpi"><b>31</b>matched pairs</div>
+  <div class="kpi"><b>77</b>eligible records</div>
+</div>
+
+<section><h2>Monetary metrics by currency (never aggregated)</h2>
+<table><tr><th>Currency</th><th>Gross</th><th>Matched</th><th>Unresolved</th>
+<th>Record-value coverage</th><th>Economic cash coverage</th></tr><tr><td>EUR</td><td>500.00</td><td>0.00</td><td>500.00</td><td>0.0%</td><td>0.0%</td></tr><tr><td>INR</td><td>171705.75</td><td>162956.75</td><td>8749.00</td><td>94.9%</td><td>94.5%</td></tr><tr><td>USD</td><td>500.00</td><td>0.00</td><td>500.00</td><td>0.0%</td><td>0.0%</td></tr></table>
+
+</section>
+
+<section><h2>Matches by rule</h2><div class="bar-row"><span class="bar-label">EXACT_REFERENCE_MATCH</span><svg width="100%" height="14" class="bar-track"><rect width="100.0%" height="14" fill="#2e7d32"></rect></svg><span class="bar-value">22</span></div><div class="bar-row"><span class="bar-label">AMOUNT_DATE_WINDOW_MATCH</span><svg width="100%" height="14" class="bar-track"><rect width="22.73%" height="14" fill="#2e7d32"></rect></svg><span class="bar-value">5</span></div><div class="bar-row"><span class="bar-label">FUZZY_DESCRIPTION_MATCH</span><svg width="100%" height="14" class="bar-track"><rect width="18.18%" height="14" fill="#2e7d32"></rect></svg><span class="bar-value">4</span></div></section>
+<section><h2>Exceptions</h2><div class="bar-row"><span class="bar-label">MISSING_COUNTERPART</span><svg width="100%" height="14" class="bar-track"><rect width="33.33%" height="14" fill="#8a6d00"></rect></svg><span class="bar-value">1</span></div><div class="bar-row"><span class="bar-label">AMOUNT_MISMATCH</span><svg width="100%" height="14" class="bar-track"><rect width="66.67%" height="14" fill="#8a6d00"></rect></svg><span class="bar-value">2</span></div><div class="bar-row"><span class="bar-label">DUPLICATE_REFERENCE</span><svg width="100%" height="14" class="bar-track"><rect width="100.0%" height="14" fill="#8a6d00"></rect></svg><span class="bar-value">3</span></div><div class="bar-row"><span class="bar-label">AMBIGUOUS_MATCH</span><svg width="100%" height="14" class="bar-track"><rect width="100.0%" height="14" fill="#8a6d00"></rect></svg><span class="bar-value">3</span></div><div class="bar-row"><span class="bar-label">CURRENCY_MISMATCH</span><svg width="100%" height="14" class="bar-track"><rect width="66.67%" height="14" fill="#8a6d00"></rect></svg><span class="bar-value">2</span></div><div class="bar-row"><span class="bar-label">STALE_TIMESTAMP</span><svg width="100%" height="14" class="bar-track"><rect width="66.67%" height="14" fill="#8a6d00"></rect></svg><span class="bar-value">2</span></div><div class="bar-row"><span class="bar-label">DESCRIPTION_TOO_FUZZY</span><svg width="100%" height="14" class="bar-track"><rect width="66.67%" height="14" fill="#8a6d00"></rect></svg><span class="bar-value">2</span></div><div class="bar-row"><span class="bar-label">DATA_FORMAT_ERROR</span><svg width="100%" height="14" class="bar-track"><rect width="0.0%" height="14" fill="#8a6d00"></rect></svg><span class="bar-value">0</span></div></section>
+
+<section><h2>Unresolved records</h2>
+<table><tr><th>Record</th><th>Reason</th><th>Severity</th><th>Recommended action</th><th>Approval required</th><th>Evidence</th></tr>
+<tr><td>bank-032</td><td>AMOUNT_MISMATCH</td><td style="color:#b3261e">HIGH</td><td>Review source entries and confirm whether a partial settlement or data-entry error occurred</td><td>yes</td><td class="meta">{&quot;amounts&quot;: [1000.0, 1500.0], &quot;variance&quot;: 0.3333}</td></tr><tr><td>bank-033</td><td>CURRENCY_MISMATCH</td><td style="color:#b3261e">HIGH</td><td>Verify FX treatment and source currency configuration</td><td>yes</td><td class="meta">{&quot;candidate_id&quot;: &quot;ledger-033&quot;, &quot;currencies&quot;: [&quot;USD&quot;, &quot;EUR&quot;]}</td></tr><tr><td>bank-034</td><td>STALE_TIMESTAMP</td><td style="color:#8a6d00">MEDIUM</td><td>Check posting-date lag between the bank and ledger systems</td><td>no</td><td class="meta">{&quot;candidate_id&quot;: &quot;ledger-034&quot;}</td></tr><tr><td>bank-035</td><td>DESCRIPTION_TOO_FUZZY</td><td style="color:#8a6d00">MEDIUM</td><td>Request manual confirmation of the transaction description</td><td>yes</td><td class="meta">{&quot;candidate_id&quot;: &quot;ledger-035&quot;, &quot;description_similarity&quot;: 0.258}</td></tr><tr><td>bank-ambiguous</td><td>AMBIGUOUS_MATCH</td><td style="color:#b3261e">HIGH</td><td>Review candidate records and add a discriminating field</td><td>yes</td><td class="meta">{&quot;candidate_count&quot;: 2, &quot;pass&quot;: 2}</td></tr><tr><td>bank-duplicate-a</td><td>DUPLICATE_REFERENCE</td><td style="color:#b3261e">HIGH</td><td>Deduplicate the source records before reconciliation</td><td>yes</td><td class="meta">{&quot;candidate_count&quot;: 1, &quot;duplicate_count&quot;: 2, &quot;reference_id&quot;: &quot;DUP-001&quot;}</td></tr><tr><td>bank-duplicate-b</td><td>DUPLICATE_REFERENCE</td><td style="color:#b3261e">HIGH</td><td>Deduplicate the source records before reconciliation</td><td>yes</td><td class="meta">{&quot;candidate_count&quot;: 1, &quot;duplicate_count&quot;: 2, &quot;reference_id&quot;: &quot;DUP-001&quot;}</td></tr><tr><td>bank-missing</td><td>MISSING_COUNTERPART</td><td style="color:#1b5e20">LOW</td><td>Check settlement timing and confirm the counterpart exists in the other source</td><td>no</td><td class="meta">{&quot;closest_candidate_id&quot;: &quot;ledger-035&quot;}</td></tr><tr><td>ledger-032</td><td>AMOUNT_MISMATCH</td><td style="color:#b3261e">HIGH</td><td>Review source entries and confirm whether a partial settlement or data-entry error occurred</td><td>yes</td><td class="meta">{&quot;amounts&quot;: [1000.0, 1500.0], &quot;variance&quot;: 0.3333}</td></tr><tr><td>ledger-033</td><td>CURRENCY_MISMATCH</td><td style="color:#b3261e">HIGH</td><td>Verify FX treatment and source currency configuration</td><td>yes</td><td class="meta">{&quot;candidate_id&quot;: &quot;bank-033&quot;, &quot;currencies&quot;: [&quot;EUR&quot;, &quot;USD&quot;]}</td></tr><tr><td>ledger-034</td><td>STALE_TIMESTAMP</td><td style="color:#8a6d00">MEDIUM</td><td>Check posting-date lag between the bank and ledger systems</td><td>no</td><td class="meta">{&quot;candidate_id&quot;: &quot;bank-034&quot;}</td></tr><tr><td>ledger-035</td><td>DESCRIPTION_TOO_FUZZY</td><td style="color:#8a6d00">MEDIUM</td><td>Request manual confirmation of the transaction description</td><td>yes</td><td class="meta">{&quot;candidate_id&quot;: &quot;bank-035&quot;, &quot;description_similarity&quot;: 0.258}</td></tr><tr><td>ledger-ambiguous-a</td><td>AMBIGUOUS_MATCH</td><td style="color:#b3261e">HIGH</td><td>Review candidate records and add a discriminating field</td><td>yes</td><td class="meta">{&quot;candidate_count&quot;: 2, &quot;pass&quot;: 2}</td></tr><tr><td>ledger-ambiguous-b</td><td>AMBIGUOUS_MATCH</td><td style="color:#b3261e">HIGH</td><td>Review candidate records and add a discriminating field</td><td>yes</td><td class="meta">{&quot;candidate_count&quot;: 2, &quot;pass&quot;: 2}</td></tr><tr><td>ledger-duplicate</td><td>DUPLICATE_REFERENCE</td><td style="color:#b3261e">HIGH</td><td>Deduplicate the source records before reconciliation</td><td>yes</td><td class="meta">{&quot;candidate_count&quot;: 1, &quot;duplicate_count&quot;: 2, &quot;reference_id&quot;: &quot;DUP-001&quot;}</td></tr></table></section>
+
+
+
+
+<section><h2>Audit</h2>
+<p class="meta">run_id: run-03da27b4ea8b6ec5 · schema_version: 2 ·
+rule_version: 2.0<br>
+engine_hash: b46157e488aa58c09d030530d8818f69433cc251ec5df82d3baf1e6bd376da0c<br>
+config_hash: 577d727a485308f684ee14fd06e12dbc8bf96116e8480f914bd947b0ce28d67c<br>
+normalized_input_hash: 03da27b4ea8b6ec5ebcbaa0e2e1b34cd75dafdc8c7719e5221dc50e639d20caf<br>
+raw_input_hash: b8d39e7e8fbda2099ac77b515f83e12d3125860e32de926d16f82fff672f404a</p>
+</section>
+</body></html>

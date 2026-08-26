@@ -1,0 +1,40 @@
+AI Finance Controller — reconciliation report
+Records: 77 eligible (0 rejected)
+Matched: 31 pairs / 62 records
+Record match rate: 80.5% (62/77)
+Pair match rate: 81.6%
+Transaction value: ₹172,705.75 gross / ₹81,476.50 reconciled / ₹9,749.00 unresolved
+Unresolved value rate: 5.6%
+Processing: 0.595 ms (129411.76 records/sec)
+
+Matches by rule:
+  EXACT_REFERENCE_MATCH: 22
+  AMOUNT_DATE_WINDOW_MATCH: 5
+  FUZZY_DESCRIPTION_MATCH: 4
+
+Exceptions:
+  MISSING_COUNTERPART: 2
+  AMOUNT_MISMATCH: 2
+  DUPLICATE_REFERENCE: 3
+  AMBIGUOUS_MATCH: 3
+  CURRENCY_MISMATCH: 3
+  STALE_TIMESTAMP: 1
+  DESCRIPTION_TOO_FUZZY: 1
+  DATA_FORMAT_ERROR: 0
+
+Unresolved records:
+  bank-032: AMOUNT_MISMATCH [HIGH] — Review source entries and confirm whether a partial settlement or data-entry error occurred
+  bank-033: CURRENCY_MISMATCH [HIGH] — Verify FX treatment and source currency configuration
+  bank-034: STALE_TIMESTAMP [MEDIUM] — Check posting-date lag between the bank and ledger systems
+  bank-035: DESCRIPTION_TOO_FUZZY [MEDIUM] — Request manual confirmation of the transaction description
+  bank-ambiguous: AMBIGUOUS_MATCH [HIGH] — Review candidate records and add a discriminating field
+  bank-duplicate-a: DUPLICATE_REFERENCE [HIGH] — Deduplicate the source records before reconciliation
+  bank-duplicate-b: DUPLICATE_REFERENCE [HIGH] — Deduplicate the source records before reconciliation
+  bank-missing: MISSING_COUNTERPART [LOW] — Check settlement timing and confirm the counterpart exists in the other source
+  ledger-032: AMOUNT_MISMATCH [HIGH] — Review source entries and confirm whether a partial settlement or data-entry error occurred
+  ledger-033: MISSING_COUNTERPART [LOW] — Check settlement timing and confirm the counterpart exists in the other source
+  ledger-034: CURRENCY_MISMATCH [HIGH] — Verify FX treatment and source currency configuration
+  ledger-035: CURRENCY_MISMATCH [HIGH] — Verify FX treatment and source currency configuration
+  ledger-ambiguous-a: AMBIGUOUS_MATCH [HIGH] — Review candidate records and add a discriminating field
+  ledger-ambiguous-b: AMBIGUOUS_MATCH [HIGH] — Review candidate records and add a discriminating field
+  ledger-duplicate: DUPLICATE_REFERENCE [HIGH] — Deduplicate the source records before reconciliation

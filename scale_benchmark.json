@@ -1,0 +1,204 @@
+{
+  "environment": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "python_version": "3.12.10"
+  },
+  "repeats": 20,
+  "warmups": 2,
+  "sizes": {
+    "1000": {
+      "record_count": 1034,
+      "dataset_hash": "91d60ab64a0e9abfcfe1e6cc812b02f38bc05d003d08f7952ccaf20c301ea6ce",
+      "engine_only": {
+        "sample_size": 20,
+        "median_ms": 13.875,
+        "p95_ms": 18.205,
+        "p95_reliable": true,
+        "p95_note": null,
+        "min_ms": 13.355,
+        "max_ms": 18.205,
+        "throughput_records_per_second_median": 74521.99,
+        "raw_ms": [
+          14.193,
+          14.544,
+          13.355,
+          13.794,
+          13.654,
+          13.705,
+          14.103,
+          13.914,
+          13.65,
+          13.644,
+          14.666,
+          14.321,
+          13.689,
+          18.205,
+          13.585,
+          13.676,
+          14.104,
+          13.836,
+          14.099,
+          14.408
+        ]
+      },
+      "end_to_end": {
+        "sample_size": 20,
+        "median_ms": 24.603,
+        "p95_ms": 27.98,
+        "p95_reliable": true,
+        "p95_note": null,
+        "min_ms": 24.029,
+        "max_ms": 27.98,
+        "throughput_records_per_second_median": 42028.25,
+        "raw_ms": [
+          24.705,
+          24.533,
+          25.584,
+          24.199,
+          27.98,
+          25.205,
+          24.531,
+          25.431,
+          25.566,
+          24.174,
+          24.672,
+          24.176,
+          24.44,
+          24.029,
+          24.683,
+          24.353,
+          26.696,
+          24.161,
+          24.526,
+          25.472
+        ]
+      }
+    },
+    "10000": {
+      "record_count": 10319,
+      "dataset_hash": "e118238b19426bc09fcd3a7c6d2f57ac8afb3fc184eb1183eb29851ced99ac7f",
+      "engine_only": {
+        "sample_size": 20,
+        "median_ms": 184.442,
+        "p95_ms": 189.303,
+        "p95_reliable": true,
+        "p95_note": null,
+        "min_ms": 176.962,
+        "max_ms": 189.303,
+        "throughput_records_per_second_median": 55947.25,
+        "raw_ms": [
+          187.81,
+          180.569,
+          184.748,
+          188.182,
+          178.499,
+          184.136,
+          189.303,
+          180.475,
+          183.95,
+          187.971,
+          177.589,
+          185.752,
+          188.705,
+          178.782,
+          185.479,
+          184.911,
+          179.822,
+          188.519,
+          176.962,
+          181.16
+        ]
+      },
+      "end_to_end": {
+        "sample_size": 20,
+        "median_ms": 296.093,
+        "p95_ms": 303.341,
+        "p95_reliable": true,
+        "p95_note": null,
+        "min_ms": 288.122,
+        "max_ms": 303.341,
+        "throughput_records_per_second_median": 34850.59,
+        "raw_ms": [
+          294.676,
+          299.112,
+          293.829,
+          303.341,
+          296.402,
+          296.508,
+          296.504,
+          295.007,
+          292.214,
+          291.061,
+          294.589,
+          294.635,
+          298.601,
+          297.164,
+          296.63,
+          299.662,
+          288.991,
+          288.122,
+          295.784,
+          296.8
+        ]
+      }
+    },
+    "100000": {
+      "record_count": 103049,
+      "dataset_hash": "5299a6ac293128a5695bd5bea0384de10a95279f1d9f5d15df9a9b1a3f5b0941",
+      "engine_only": {
+        "sample_size": 5,
+        "median_ms": 5114.484,
+        "p95_ms": null,
+        "p95_reliable": false,
+        "p95_note": "only 5 samples (<20); p95 omitted as unreliable",
+        "min_ms": 5030.089,
+        "max_ms": 5289.277,
+        "throughput_records_per_second_median": 20148.47,
+        "raw_ms": [
+          5283.806,
+          5114.484,
+          5090.113,
+          5289.277,
+          5030.089
+        ]
+      },
+      "end_to_end": {
+        "sample_size": 5,
+        "median_ms": 6204.021,
+        "p95_ms": null,
+        "p95_reliable": false,
+        "p95_note": "only 5 samples (<20); p95 omitted as unreliable",
+        "min_ms": 6119.411,
+        "max_ms": 6354.387,
+        "throughput_records_per_second_median": 16610.04,
+        "raw_ms": [
+          6286.282,
+          6354.387,
+          6204.021,
+          6119.411,
+          6129.835
+        ]
+      }
+    }
+  },
+  "dense_adversarial": {
+    "record_count": 4000,
+    "note": "many records clustered at nearly the same amount -- documented worst case",
+    "engine_only": {
+      "sample_size": 3,
+      "median_ms": 1164.8,
+      "p95_ms": null,
+      "p95_reliable": false,
+      "p95_note": "only 3 samples (<20); p95 omitted as unreliable",
+      "min_ms": 1154.948,
+      "max_ms": 1194.556,
+      "throughput_records_per_second_median": 3434.07,
+      "raw_ms": [
+        1194.556,
+        1154.948,
+        1164.8
+      ]
+    }
+  }
+}

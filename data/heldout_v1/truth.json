@@ -1,0 +1,1640 @@
+[
+  {
+    "record_id": "ho-exact-b000",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ho-exact-l000",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-exact-l000",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ho-exact-b000",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-exact-b001",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ho-exact-l001",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-exact-l001",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ho-exact-b001",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-exact-b002",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ho-exact-l002",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-exact-l002",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ho-exact-b002",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-exact-b003",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ho-exact-l003",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-exact-l003",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ho-exact-b003",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-exact-b004",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ho-exact-l004",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-exact-l004",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ho-exact-b004",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-exact-b005",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ho-exact-l005",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-exact-l005",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ho-exact-b005",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-exact-b006",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ho-exact-l006",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-exact-l006",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ho-exact-b006",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-exact-b007",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ho-exact-l007",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-exact-l007",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ho-exact-b007",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-exact-b008",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ho-exact-l008",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-exact-l008",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ho-exact-b008",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-exact-b009",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ho-exact-l009",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-exact-l009",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ho-exact-b009",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-exact-b010",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ho-exact-l010",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-exact-l010",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ho-exact-b010",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-exact-b011",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ho-exact-l011",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-exact-l011",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ho-exact-b011",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-exact-b012",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ho-exact-l012",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-exact-l012",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ho-exact-b012",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-exact-b013",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ho-exact-l013",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-exact-l013",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ho-exact-b013",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-exact-b014",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ho-exact-l014",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-exact-l014",
+    "expected_status": "MATCHED",
+    "expected_label": "EXACT_REFERENCE_MATCH",
+    "expected_counterpart": "ho-exact-b014",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-mismatch-b000",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMOUNT_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-mismatch-l000",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMOUNT_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-mismatch-b001",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMOUNT_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-mismatch-l001",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMOUNT_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-mismatch-b002",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMOUNT_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-mismatch-l002",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMOUNT_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-mismatch-b003",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMOUNT_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-mismatch-l003",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMOUNT_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-mismatch-b004",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMOUNT_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-mismatch-l004",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMOUNT_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-mismatch-b005",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMOUNT_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-mismatch-l005",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMOUNT_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-mismatch-b006",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMOUNT_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-mismatch-l006",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMOUNT_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-mismatch-b007",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMOUNT_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-mismatch-l007",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMOUNT_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-mismatch-b008",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMOUNT_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-mismatch-l008",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMOUNT_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-mismatch-b009",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMOUNT_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-mismatch-l009",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMOUNT_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-mismatch-b010",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMOUNT_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-mismatch-l010",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMOUNT_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-mismatch-b011",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMOUNT_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-mismatch-l011",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMOUNT_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-dup-a000",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DUPLICATE_REFERENCE",
+    "expected_counterpart": null,
+    "cluster_id": "dup-cluster-00"
+  },
+  {
+    "record_id": "ho-dup-b000",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DUPLICATE_REFERENCE",
+    "expected_counterpart": null,
+    "cluster_id": "dup-cluster-00"
+  },
+  {
+    "record_id": "ho-dup-l000",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DUPLICATE_REFERENCE",
+    "expected_counterpart": null,
+    "cluster_id": "dup-cluster-00"
+  },
+  {
+    "record_id": "ho-dup-a001",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DUPLICATE_REFERENCE",
+    "expected_counterpart": null,
+    "cluster_id": "dup-cluster-01"
+  },
+  {
+    "record_id": "ho-dup-b001",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DUPLICATE_REFERENCE",
+    "expected_counterpart": null,
+    "cluster_id": "dup-cluster-01"
+  },
+  {
+    "record_id": "ho-dup-l001",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DUPLICATE_REFERENCE",
+    "expected_counterpart": null,
+    "cluster_id": "dup-cluster-01"
+  },
+  {
+    "record_id": "ho-dup-a002",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DUPLICATE_REFERENCE",
+    "expected_counterpart": null,
+    "cluster_id": "dup-cluster-02"
+  },
+  {
+    "record_id": "ho-dup-b002",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DUPLICATE_REFERENCE",
+    "expected_counterpart": null,
+    "cluster_id": "dup-cluster-02"
+  },
+  {
+    "record_id": "ho-dup-l002",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DUPLICATE_REFERENCE",
+    "expected_counterpart": null,
+    "cluster_id": "dup-cluster-02"
+  },
+  {
+    "record_id": "ho-dup-a003",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DUPLICATE_REFERENCE",
+    "expected_counterpart": null,
+    "cluster_id": "dup-cluster-03"
+  },
+  {
+    "record_id": "ho-dup-b003",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DUPLICATE_REFERENCE",
+    "expected_counterpart": null,
+    "cluster_id": "dup-cluster-03"
+  },
+  {
+    "record_id": "ho-dup-l003",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DUPLICATE_REFERENCE",
+    "expected_counterpart": null,
+    "cluster_id": "dup-cluster-03"
+  },
+  {
+    "record_id": "ho-dup-a004",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DUPLICATE_REFERENCE",
+    "expected_counterpart": null,
+    "cluster_id": "dup-cluster-04"
+  },
+  {
+    "record_id": "ho-dup-b004",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DUPLICATE_REFERENCE",
+    "expected_counterpart": null,
+    "cluster_id": "dup-cluster-04"
+  },
+  {
+    "record_id": "ho-dup-l004",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DUPLICATE_REFERENCE",
+    "expected_counterpart": null,
+    "cluster_id": "dup-cluster-04"
+  },
+  {
+    "record_id": "ho-dup-a005",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DUPLICATE_REFERENCE",
+    "expected_counterpart": null,
+    "cluster_id": "dup-cluster-05"
+  },
+  {
+    "record_id": "ho-dup-b005",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DUPLICATE_REFERENCE",
+    "expected_counterpart": null,
+    "cluster_id": "dup-cluster-05"
+  },
+  {
+    "record_id": "ho-dup-l005",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DUPLICATE_REFERENCE",
+    "expected_counterpart": null,
+    "cluster_id": "dup-cluster-05"
+  },
+  {
+    "record_id": "ho-window-b000",
+    "expected_status": "MATCHED",
+    "expected_label": "AMOUNT_DATE_WINDOW_MATCH",
+    "expected_counterpart": "ho-window-l000",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-window-l000",
+    "expected_status": "MATCHED",
+    "expected_label": "AMOUNT_DATE_WINDOW_MATCH",
+    "expected_counterpart": "ho-window-b000",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-window-b001",
+    "expected_status": "MATCHED",
+    "expected_label": "AMOUNT_DATE_WINDOW_MATCH",
+    "expected_counterpart": "ho-window-l001",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-window-l001",
+    "expected_status": "MATCHED",
+    "expected_label": "AMOUNT_DATE_WINDOW_MATCH",
+    "expected_counterpart": "ho-window-b001",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-window-b002",
+    "expected_status": "MATCHED",
+    "expected_label": "AMOUNT_DATE_WINDOW_MATCH",
+    "expected_counterpart": "ho-window-l002",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-window-l002",
+    "expected_status": "MATCHED",
+    "expected_label": "AMOUNT_DATE_WINDOW_MATCH",
+    "expected_counterpart": "ho-window-b002",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-window-b003",
+    "expected_status": "MATCHED",
+    "expected_label": "AMOUNT_DATE_WINDOW_MATCH",
+    "expected_counterpart": "ho-window-l003",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-window-l003",
+    "expected_status": "MATCHED",
+    "expected_label": "AMOUNT_DATE_WINDOW_MATCH",
+    "expected_counterpart": "ho-window-b003",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-window-b004",
+    "expected_status": "MATCHED",
+    "expected_label": "AMOUNT_DATE_WINDOW_MATCH",
+    "expected_counterpart": "ho-window-l004",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-window-l004",
+    "expected_status": "MATCHED",
+    "expected_label": "AMOUNT_DATE_WINDOW_MATCH",
+    "expected_counterpart": "ho-window-b004",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-window-b005",
+    "expected_status": "MATCHED",
+    "expected_label": "AMOUNT_DATE_WINDOW_MATCH",
+    "expected_counterpart": "ho-window-l005",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-window-l005",
+    "expected_status": "MATCHED",
+    "expected_label": "AMOUNT_DATE_WINDOW_MATCH",
+    "expected_counterpart": "ho-window-b005",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-window-b006",
+    "expected_status": "MATCHED",
+    "expected_label": "AMOUNT_DATE_WINDOW_MATCH",
+    "expected_counterpart": "ho-window-l006",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-window-l006",
+    "expected_status": "MATCHED",
+    "expected_label": "AMOUNT_DATE_WINDOW_MATCH",
+    "expected_counterpart": "ho-window-b006",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-window-b007",
+    "expected_status": "MATCHED",
+    "expected_label": "AMOUNT_DATE_WINDOW_MATCH",
+    "expected_counterpart": "ho-window-l007",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-window-l007",
+    "expected_status": "MATCHED",
+    "expected_label": "AMOUNT_DATE_WINDOW_MATCH",
+    "expected_counterpart": "ho-window-b007",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-window-b008",
+    "expected_status": "MATCHED",
+    "expected_label": "AMOUNT_DATE_WINDOW_MATCH",
+    "expected_counterpart": "ho-window-l008",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-window-l008",
+    "expected_status": "MATCHED",
+    "expected_label": "AMOUNT_DATE_WINDOW_MATCH",
+    "expected_counterpart": "ho-window-b008",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-window-b009",
+    "expected_status": "MATCHED",
+    "expected_label": "AMOUNT_DATE_WINDOW_MATCH",
+    "expected_counterpart": "ho-window-l009",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-window-l009",
+    "expected_status": "MATCHED",
+    "expected_label": "AMOUNT_DATE_WINDOW_MATCH",
+    "expected_counterpart": "ho-window-b009",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-window-b010",
+    "expected_status": "MATCHED",
+    "expected_label": "AMOUNT_DATE_WINDOW_MATCH",
+    "expected_counterpart": "ho-window-l010",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-window-l010",
+    "expected_status": "MATCHED",
+    "expected_label": "AMOUNT_DATE_WINDOW_MATCH",
+    "expected_counterpart": "ho-window-b010",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-window-b011",
+    "expected_status": "MATCHED",
+    "expected_label": "AMOUNT_DATE_WINDOW_MATCH",
+    "expected_counterpart": "ho-window-l011",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-window-l011",
+    "expected_status": "MATCHED",
+    "expected_label": "AMOUNT_DATE_WINDOW_MATCH",
+    "expected_counterpart": "ho-window-b011",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzy-b000",
+    "expected_status": "MATCHED",
+    "expected_label": "FUZZY_DESCRIPTION_MATCH",
+    "expected_counterpart": "ho-fuzzy-l000",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzy-l000",
+    "expected_status": "MATCHED",
+    "expected_label": "FUZZY_DESCRIPTION_MATCH",
+    "expected_counterpart": "ho-fuzzy-b000",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzy-b001",
+    "expected_status": "MATCHED",
+    "expected_label": "FUZZY_DESCRIPTION_MATCH",
+    "expected_counterpart": "ho-fuzzy-l001",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzy-l001",
+    "expected_status": "MATCHED",
+    "expected_label": "FUZZY_DESCRIPTION_MATCH",
+    "expected_counterpart": "ho-fuzzy-b001",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzy-b002",
+    "expected_status": "MATCHED",
+    "expected_label": "FUZZY_DESCRIPTION_MATCH",
+    "expected_counterpart": "ho-fuzzy-l002",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzy-l002",
+    "expected_status": "MATCHED",
+    "expected_label": "FUZZY_DESCRIPTION_MATCH",
+    "expected_counterpart": "ho-fuzzy-b002",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzy-b003",
+    "expected_status": "MATCHED",
+    "expected_label": "FUZZY_DESCRIPTION_MATCH",
+    "expected_counterpart": "ho-fuzzy-l003",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzy-l003",
+    "expected_status": "MATCHED",
+    "expected_label": "FUZZY_DESCRIPTION_MATCH",
+    "expected_counterpart": "ho-fuzzy-b003",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzy-b004",
+    "expected_status": "MATCHED",
+    "expected_label": "FUZZY_DESCRIPTION_MATCH",
+    "expected_counterpart": "ho-fuzzy-l004",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzy-l004",
+    "expected_status": "MATCHED",
+    "expected_label": "FUZZY_DESCRIPTION_MATCH",
+    "expected_counterpart": "ho-fuzzy-b004",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzy-b005",
+    "expected_status": "MATCHED",
+    "expected_label": "FUZZY_DESCRIPTION_MATCH",
+    "expected_counterpart": "ho-fuzzy-l005",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzy-l005",
+    "expected_status": "MATCHED",
+    "expected_label": "FUZZY_DESCRIPTION_MATCH",
+    "expected_counterpart": "ho-fuzzy-b005",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzy-b006",
+    "expected_status": "MATCHED",
+    "expected_label": "FUZZY_DESCRIPTION_MATCH",
+    "expected_counterpart": "ho-fuzzy-l006",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzy-l006",
+    "expected_status": "MATCHED",
+    "expected_label": "FUZZY_DESCRIPTION_MATCH",
+    "expected_counterpart": "ho-fuzzy-b006",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzy-b007",
+    "expected_status": "MATCHED",
+    "expected_label": "FUZZY_DESCRIPTION_MATCH",
+    "expected_counterpart": "ho-fuzzy-l007",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzy-l007",
+    "expected_status": "MATCHED",
+    "expected_label": "FUZZY_DESCRIPTION_MATCH",
+    "expected_counterpart": "ho-fuzzy-b007",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzy-b008",
+    "expected_status": "MATCHED",
+    "expected_label": "FUZZY_DESCRIPTION_MATCH",
+    "expected_counterpart": "ho-fuzzy-l008",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzy-l008",
+    "expected_status": "MATCHED",
+    "expected_label": "FUZZY_DESCRIPTION_MATCH",
+    "expected_counterpart": "ho-fuzzy-b008",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzy-b009",
+    "expected_status": "MATCHED",
+    "expected_label": "FUZZY_DESCRIPTION_MATCH",
+    "expected_counterpart": "ho-fuzzy-l009",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzy-l009",
+    "expected_status": "MATCHED",
+    "expected_label": "FUZZY_DESCRIPTION_MATCH",
+    "expected_counterpart": "ho-fuzzy-b009",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzy-b010",
+    "expected_status": "MATCHED",
+    "expected_label": "FUZZY_DESCRIPTION_MATCH",
+    "expected_counterpart": "ho-fuzzy-l010",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzy-l010",
+    "expected_status": "MATCHED",
+    "expected_label": "FUZZY_DESCRIPTION_MATCH",
+    "expected_counterpart": "ho-fuzzy-b010",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzy-b011",
+    "expected_status": "MATCHED",
+    "expected_label": "FUZZY_DESCRIPTION_MATCH",
+    "expected_counterpart": "ho-fuzzy-l011",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzy-l011",
+    "expected_status": "MATCHED",
+    "expected_label": "FUZZY_DESCRIPTION_MATCH",
+    "expected_counterpart": "ho-fuzzy-b011",
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-amb-b000",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMBIGUOUS_MATCH",
+    "expected_counterpart": null,
+    "cluster_id": "amb-cluster-00"
+  },
+  {
+    "record_id": "ho-amb-l000a",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMBIGUOUS_MATCH",
+    "expected_counterpart": null,
+    "cluster_id": "amb-cluster-00"
+  },
+  {
+    "record_id": "ho-amb-l000b",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMBIGUOUS_MATCH",
+    "expected_counterpart": null,
+    "cluster_id": "amb-cluster-00"
+  },
+  {
+    "record_id": "ho-amb-b001",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMBIGUOUS_MATCH",
+    "expected_counterpart": null,
+    "cluster_id": "amb-cluster-01"
+  },
+  {
+    "record_id": "ho-amb-l001a",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMBIGUOUS_MATCH",
+    "expected_counterpart": null,
+    "cluster_id": "amb-cluster-01"
+  },
+  {
+    "record_id": "ho-amb-l001b",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMBIGUOUS_MATCH",
+    "expected_counterpart": null,
+    "cluster_id": "amb-cluster-01"
+  },
+  {
+    "record_id": "ho-amb-b002",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMBIGUOUS_MATCH",
+    "expected_counterpart": null,
+    "cluster_id": "amb-cluster-02"
+  },
+  {
+    "record_id": "ho-amb-l002a",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMBIGUOUS_MATCH",
+    "expected_counterpart": null,
+    "cluster_id": "amb-cluster-02"
+  },
+  {
+    "record_id": "ho-amb-l002b",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMBIGUOUS_MATCH",
+    "expected_counterpart": null,
+    "cluster_id": "amb-cluster-02"
+  },
+  {
+    "record_id": "ho-amb-b003",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMBIGUOUS_MATCH",
+    "expected_counterpart": null,
+    "cluster_id": "amb-cluster-03"
+  },
+  {
+    "record_id": "ho-amb-l003a",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMBIGUOUS_MATCH",
+    "expected_counterpart": null,
+    "cluster_id": "amb-cluster-03"
+  },
+  {
+    "record_id": "ho-amb-l003b",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMBIGUOUS_MATCH",
+    "expected_counterpart": null,
+    "cluster_id": "amb-cluster-03"
+  },
+  {
+    "record_id": "ho-amb-b004",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMBIGUOUS_MATCH",
+    "expected_counterpart": null,
+    "cluster_id": "amb-cluster-04"
+  },
+  {
+    "record_id": "ho-amb-l004a",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMBIGUOUS_MATCH",
+    "expected_counterpart": null,
+    "cluster_id": "amb-cluster-04"
+  },
+  {
+    "record_id": "ho-amb-l004b",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMBIGUOUS_MATCH",
+    "expected_counterpart": null,
+    "cluster_id": "amb-cluster-04"
+  },
+  {
+    "record_id": "ho-amb-b005",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMBIGUOUS_MATCH",
+    "expected_counterpart": null,
+    "cluster_id": "amb-cluster-05"
+  },
+  {
+    "record_id": "ho-amb-l005a",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMBIGUOUS_MATCH",
+    "expected_counterpart": null,
+    "cluster_id": "amb-cluster-05"
+  },
+  {
+    "record_id": "ho-amb-l005b",
+    "expected_status": "UNMATCHED",
+    "expected_label": "AMBIGUOUS_MATCH",
+    "expected_counterpart": null,
+    "cluster_id": "amb-cluster-05"
+  },
+  {
+    "record_id": "ho-stale-b000",
+    "expected_status": "UNMATCHED",
+    "expected_label": "STALE_TIMESTAMP",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-stale-l000",
+    "expected_status": "UNMATCHED",
+    "expected_label": "STALE_TIMESTAMP",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-stale-b001",
+    "expected_status": "UNMATCHED",
+    "expected_label": "STALE_TIMESTAMP",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-stale-l001",
+    "expected_status": "UNMATCHED",
+    "expected_label": "STALE_TIMESTAMP",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-stale-b002",
+    "expected_status": "UNMATCHED",
+    "expected_label": "STALE_TIMESTAMP",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-stale-l002",
+    "expected_status": "UNMATCHED",
+    "expected_label": "STALE_TIMESTAMP",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-stale-b003",
+    "expected_status": "UNMATCHED",
+    "expected_label": "STALE_TIMESTAMP",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-stale-l003",
+    "expected_status": "UNMATCHED",
+    "expected_label": "STALE_TIMESTAMP",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-stale-b004",
+    "expected_status": "UNMATCHED",
+    "expected_label": "STALE_TIMESTAMP",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-stale-l004",
+    "expected_status": "UNMATCHED",
+    "expected_label": "STALE_TIMESTAMP",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-stale-b005",
+    "expected_status": "UNMATCHED",
+    "expected_label": "STALE_TIMESTAMP",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-stale-l005",
+    "expected_status": "UNMATCHED",
+    "expected_label": "STALE_TIMESTAMP",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-stale-b006",
+    "expected_status": "UNMATCHED",
+    "expected_label": "STALE_TIMESTAMP",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-stale-l006",
+    "expected_status": "UNMATCHED",
+    "expected_label": "STALE_TIMESTAMP",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-stale-b007",
+    "expected_status": "UNMATCHED",
+    "expected_label": "STALE_TIMESTAMP",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-stale-l007",
+    "expected_status": "UNMATCHED",
+    "expected_label": "STALE_TIMESTAMP",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-stale-b008",
+    "expected_status": "UNMATCHED",
+    "expected_label": "STALE_TIMESTAMP",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-stale-l008",
+    "expected_status": "UNMATCHED",
+    "expected_label": "STALE_TIMESTAMP",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-stale-b009",
+    "expected_status": "UNMATCHED",
+    "expected_label": "STALE_TIMESTAMP",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-stale-l009",
+    "expected_status": "UNMATCHED",
+    "expected_label": "STALE_TIMESTAMP",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-stale-b010",
+    "expected_status": "UNMATCHED",
+    "expected_label": "STALE_TIMESTAMP",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-stale-l010",
+    "expected_status": "UNMATCHED",
+    "expected_label": "STALE_TIMESTAMP",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-stale-b011",
+    "expected_status": "UNMATCHED",
+    "expected_label": "STALE_TIMESTAMP",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-stale-l011",
+    "expected_status": "UNMATCHED",
+    "expected_label": "STALE_TIMESTAMP",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzfail-b000",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DESCRIPTION_TOO_FUZZY",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzfail-l000",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DESCRIPTION_TOO_FUZZY",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzfail-b001",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DESCRIPTION_TOO_FUZZY",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzfail-l001",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DESCRIPTION_TOO_FUZZY",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzfail-b002",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DESCRIPTION_TOO_FUZZY",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzfail-l002",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DESCRIPTION_TOO_FUZZY",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzfail-b003",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DESCRIPTION_TOO_FUZZY",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzfail-l003",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DESCRIPTION_TOO_FUZZY",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzfail-b004",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DESCRIPTION_TOO_FUZZY",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzfail-l004",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DESCRIPTION_TOO_FUZZY",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzfail-b005",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DESCRIPTION_TOO_FUZZY",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzfail-l005",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DESCRIPTION_TOO_FUZZY",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzfail-b006",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DESCRIPTION_TOO_FUZZY",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzfail-l006",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DESCRIPTION_TOO_FUZZY",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzfail-b007",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DESCRIPTION_TOO_FUZZY",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzfail-l007",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DESCRIPTION_TOO_FUZZY",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzfail-b008",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DESCRIPTION_TOO_FUZZY",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzfail-l008",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DESCRIPTION_TOO_FUZZY",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzfail-b009",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DESCRIPTION_TOO_FUZZY",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzfail-l009",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DESCRIPTION_TOO_FUZZY",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzfail-b010",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DESCRIPTION_TOO_FUZZY",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzfail-l010",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DESCRIPTION_TOO_FUZZY",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzfail-b011",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DESCRIPTION_TOO_FUZZY",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fuzzfail-l011",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DESCRIPTION_TOO_FUZZY",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fx-b000",
+    "expected_status": "UNMATCHED",
+    "expected_label": "CURRENCY_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fx-l000",
+    "expected_status": "UNMATCHED",
+    "expected_label": "CURRENCY_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fx-b001",
+    "expected_status": "UNMATCHED",
+    "expected_label": "CURRENCY_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fx-l001",
+    "expected_status": "UNMATCHED",
+    "expected_label": "CURRENCY_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fx-b002",
+    "expected_status": "UNMATCHED",
+    "expected_label": "CURRENCY_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fx-l002",
+    "expected_status": "UNMATCHED",
+    "expected_label": "CURRENCY_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fx-b003",
+    "expected_status": "UNMATCHED",
+    "expected_label": "CURRENCY_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fx-l003",
+    "expected_status": "UNMATCHED",
+    "expected_label": "CURRENCY_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fx-b004",
+    "expected_status": "UNMATCHED",
+    "expected_label": "CURRENCY_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fx-l004",
+    "expected_status": "UNMATCHED",
+    "expected_label": "CURRENCY_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fx-b005",
+    "expected_status": "UNMATCHED",
+    "expected_label": "CURRENCY_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fx-l005",
+    "expected_status": "UNMATCHED",
+    "expected_label": "CURRENCY_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fx-b006",
+    "expected_status": "UNMATCHED",
+    "expected_label": "CURRENCY_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fx-l006",
+    "expected_status": "UNMATCHED",
+    "expected_label": "CURRENCY_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fx-b007",
+    "expected_status": "UNMATCHED",
+    "expected_label": "CURRENCY_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fx-l007",
+    "expected_status": "UNMATCHED",
+    "expected_label": "CURRENCY_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fx-b008",
+    "expected_status": "UNMATCHED",
+    "expected_label": "CURRENCY_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fx-l008",
+    "expected_status": "UNMATCHED",
+    "expected_label": "CURRENCY_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fx-b009",
+    "expected_status": "UNMATCHED",
+    "expected_label": "CURRENCY_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fx-l009",
+    "expected_status": "UNMATCHED",
+    "expected_label": "CURRENCY_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fx-b010",
+    "expected_status": "UNMATCHED",
+    "expected_label": "CURRENCY_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fx-l010",
+    "expected_status": "UNMATCHED",
+    "expected_label": "CURRENCY_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fx-b011",
+    "expected_status": "UNMATCHED",
+    "expected_label": "CURRENCY_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fx-l011",
+    "expected_status": "UNMATCHED",
+    "expected_label": "CURRENCY_MISMATCH",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-missing-b000",
+    "expected_status": "UNMATCHED",
+    "expected_label": "MISSING_COUNTERPART",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-missing-b001",
+    "expected_status": "UNMATCHED",
+    "expected_label": "MISSING_COUNTERPART",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-missing-b002",
+    "expected_status": "UNMATCHED",
+    "expected_label": "MISSING_COUNTERPART",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-missing-b003",
+    "expected_status": "UNMATCHED",
+    "expected_label": "MISSING_COUNTERPART",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-missing-b004",
+    "expected_status": "UNMATCHED",
+    "expected_label": "MISSING_COUNTERPART",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-missing-b005",
+    "expected_status": "UNMATCHED",
+    "expected_label": "MISSING_COUNTERPART",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-missing-b006",
+    "expected_status": "UNMATCHED",
+    "expected_label": "MISSING_COUNTERPART",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-missing-b007",
+    "expected_status": "UNMATCHED",
+    "expected_label": "MISSING_COUNTERPART",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-missing-b008",
+    "expected_status": "UNMATCHED",
+    "expected_label": "MISSING_COUNTERPART",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-missing-b009",
+    "expected_status": "UNMATCHED",
+    "expected_label": "MISSING_COUNTERPART",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-missing-b010",
+    "expected_status": "UNMATCHED",
+    "expected_label": "MISSING_COUNTERPART",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-missing-b011",
+    "expected_status": "UNMATCHED",
+    "expected_label": "MISSING_COUNTERPART",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fmterr-000",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DATA_FORMAT_ERROR",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fmterr-001",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DATA_FORMAT_ERROR",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fmterr-002",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DATA_FORMAT_ERROR",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fmterr-003",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DATA_FORMAT_ERROR",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fmterr-004",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DATA_FORMAT_ERROR",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fmterr-005",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DATA_FORMAT_ERROR",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fmterr-006",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DATA_FORMAT_ERROR",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fmterr-007",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DATA_FORMAT_ERROR",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fmterr-008",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DATA_FORMAT_ERROR",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fmterr-009",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DATA_FORMAT_ERROR",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fmterr-010",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DATA_FORMAT_ERROR",
+    "expected_counterpart": null,
+    "cluster_id": null
+  },
+  {
+    "record_id": "ho-fmterr-011",
+    "expected_status": "UNMATCHED",
+    "expected_label": "DATA_FORMAT_ERROR",
+    "expected_counterpart": null,
+    "cluster_id": null
+  }
+]
