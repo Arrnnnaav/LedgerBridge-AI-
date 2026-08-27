@@ -1,38 +1,38 @@
 # AI Finance Controller
 
-Deterministic bank-versus-ledger reconciliation for the Razorpay Buildathon Track 04.
+**Auditable bank, ledger & Razorpay reconciliation** for the Razorpay Buildathon Track 04 — a deterministic 3-pass matcher that reports what it matched, which rule and evidence produced each decision, and an honest, evidenced list of everything it couldn't resolve.
 
-The project closes one finance-ops loop across a reproducible synthetic batch of more than 50 records. It reports record-level coverage, successful pairs, currency-safe monetary metrics, processing time, and an explicit exception list — plus, separately, evaluation against a sealed, specification-derived held-out corpus (see below for exactly what that claim does and doesn't mean).
+**Proof points** (all reproducible via the commands below, artifacts committed in this repo):
+
+| | |
+|---|---|
+| Demo batch | 77 records · 62 matched · 15 evidenced exceptions |
+| Currency-safe coverage | 94.9% INR record-value coverage (never aggregated across currencies) |
+| Scale | 103,049 records · 5.114s median engine time (n=5) · ~20.1k rec/s |
+| Sealed benchmark | 234 records, frozen before its first evaluation · strict accuracy / pair F1 / macro-F1 all **1.0** (specification consistency, not real-world accuracy — see below) |
+
+```mermaid
+flowchart LR
+    subgraph Deterministic["Deterministic core (all decisions made here)"]
+        A[Bank / Ledger / Razorpay CSV] --> B[Validate + normalize]
+        B --> C[3-pass matcher\nexact → amount/date → fuzzy]
+        C --> D[Exception classification\nseverity, action, approval, stop]
+        D --> E[Currency-safe metrics\n+ full audit hash chain]
+    end
+    E --> F[JSON / CSV / HTML dashboard]
+    E -.read-only, never decides.-> G["Optional: Ollama narration\n(deterministic template fallback)"]
+```
 
 ## Quick start
 
 ```bash
 python -m pip install -r requirements.txt
-python main.py --demo
-python main.py --demo --output report.json --exceptions exceptions.csv --dashboard report.html
-python main.py --demo --explain bank-032 --natural
-python main.py --demo --narrate
-python evaluate.py report.json data/ground_truth.json           # conformance fixture, not accuracy evidence
-
-# sealed, specification-derived benchmark: run the held-out corpus through the matcher
-# first, THEN evaluate that report against its own truth file -- report.json above is
-# the demo batch and shares no record IDs with heldout_v1, so evaluating it against
-# heldout_v1's truth is a script error, not a real evaluation.
-python main.py --bank data/heldout_v1/bank.csv --ledger data/heldout_v1/ledger.csv --output heldout_report.json
-python evaluate.py heldout_report.json data/heldout_v1/truth.json
-
-python -m pytest -q
-python scripts/run_multiseed_eval.py --seeds 50 --records 500
-python scripts/benchmark_scale.py
-
-# three-way (bank / ledger / razorpay settlement) reconciliation -- see "Multi-source
-# reconciliation" below. bank<->ledger stays the two-way pipeline above; this adds
-# razorpay<->ledger (1:1) and razorpay payout batch<->bank (many:1).
-python main.py --three-way-demo --output three_way_report.json
-python main.py --bank bank.csv --ledger ledger.csv --razorpay razorpay.csv --output three_way_report.json
+python main.py --demo --output report.json --dashboard report.html   # two-way: bank <-> ledger
+python main.py --three-way-demo --output three_way_report.json       # + razorpay settlement (1:1 and many:1)
+python -m pytest -q                                                   # 45/45
 ```
 
-The demo uses seed `42`, so repeated runs produce the same records and decisions. Runtime matching never reads ground truth; `evaluate.py` uses it only for independent scoring. `--natural` and `--narrate` call a local Ollama model if one is running (`ollama pull llama3.2`); without it, they fall back to deterministic template narration automatically — the CLI works fully either way, and every narrated line discloses which path produced it.
+The demo uses seed `42`, so repeated runs produce the same records and decisions. Runtime matching never reads ground truth; `evaluate.py` scores a report against it offline, after the fact — the matcher never sees it. `--natural` and `--narrate` call a local Ollama model if one is running (`ollama pull llama3.2`); without it, they fall back to deterministic template narration automatically — the CLI works fully either way, and every narrated line discloses which path produced it. Full command reference (held-out evaluation, robustness benchmark, scale benchmark) is below.
 
 ## Pipeline
 
@@ -53,11 +53,30 @@ Matching is deterministic and indexed (reference lookup + amount-sorted range qu
 
 `ReconciliationEngine.run()` takes an explicit `source_pair` (default `("bank", "ledger")`) and fails fast — raises, rather than silently dropping records — if given input outside that pair.
 
+## Full command reference
+
+```bash
+python main.py --demo --explain bank-032 --natural
+python main.py --demo --narrate
+python evaluate.py report.json data/ground_truth.json           # conformance fixture, not accuracy evidence
+
+# sealed, specification-derived benchmark: run the held-out corpus through the matcher
+# first, THEN evaluate that report against its own truth file -- report.json above is
+# the demo batch and shares no record IDs with heldout_v1, so evaluating it against
+# heldout_v1's truth is a script error, not a real evaluation.
+python main.py --bank data/heldout_v1/bank.csv --ledger data/heldout_v1/ledger.csv --output heldout_report.json
+python evaluate.py heldout_report.json data/heldout_v1/truth.json
+
+python scripts/run_multiseed_eval.py --seeds 50 --records 500    # synthetic robustness benchmark
+python scripts/benchmark_scale.py                                 # throughput (see scale_benchmark.json)
+python main.py --bank bank.csv --ledger ledger.csv --razorpay razorpay.csv --output three_way_report.json
+```
+
 ## Accuracy evidence: three corpora, none of them confused for real-world data
 
 None of these is "independent accuracy" in the sense of human-reviewed real-world data — that would require a second reviewer this pipeline doesn't have. They're kept separate because they trade off differently between honesty and effort:
 
-- **`data/heldout_v1/`** — a **sealed, specification-derived benchmark** (≥200 records, ≥10 instances per outcome class, ≥5 duplicate clusters, ≥5 ambiguous clusters). Its scenarios and expected labels (`scripts/author_heldout_v1.py`) were derived by direct reasoning about the published tolerance/window formulas, not by running the generator or the matcher, and the corpus was frozen (SHA-256-hashed, see `manifest.json`) before any rule was tuned against it. It is **not** independent real-world accuracy evidence — the same person who wrote the matcher also wrote this corpus's expected labels, from the same spec the matcher implements. What it *does* demonstrate: the matcher's actual behavior matches the spec's stated contract on cases the matcher was never literally hard-coded against (unlike `ground_truth.json` below).
+- **`data/heldout_v1/`** — a **specification-derived benchmark, frozen (SHA-256-hashed, see `manifest.json`) before its first evaluation** (≥200 records, ≥10 instances per outcome class, ≥5 duplicate clusters, ≥5 ambiguous clusters). Its scenarios and expected labels (`scripts/author_heldout_v1.py`) were derived by direct reasoning about the published tolerance/window formulas, not by running the generator or the matcher, and no rule was tuned against it before that first evaluation. It is **not** independent real-world accuracy evidence — the same person who wrote the matcher also wrote this corpus's expected labels, from the same spec the matcher implements. What it *does* demonstrate: the matcher's actual behavior matches the spec's stated contract on cases the matcher was never literally hard-coded against (unlike `ground_truth.json` below).
 - **`data/ground_truth.json`** (from `--demo`) — a fixed conformance fixture with hand-planted per-category counts, used for regression tests and the demo walkthrough. Its numbers are **not** accuracy evidence of any kind — the matcher's exact tolerances were built and tuned against this exact fixture.
 - **`scripts/run_multiseed_eval.py`** — a *synthetic robustness benchmark*: 50 seeds × 500 procedurally-generated records with occasional deliberate cross-case noise, reporting mean ± stdev accuracy. Measures robustness under randomized conditions, not accuracy against any external standard.
 
@@ -108,7 +127,7 @@ finance_controller/             implementation packages
   narration.py                  Ollama narration with deterministic template fallback
   dashboard.py                  self-contained, escaped HTML dashboard
   benchmark_generation.py       procedural population generator for the robustness benchmark
-data/heldout_v1/                sealed, specification-derived benchmark (see "Accuracy evidence" above)
+data/heldout_v1/                specification-derived benchmark, frozen before its first evaluation (see "Accuracy evidence" above)
 data/                           generated demo data (conformance fixture only)
 scripts/                        multi-seed robustness benchmark, scale benchmark, corpus authoring
 tests/                          unit and end-to-end tests
