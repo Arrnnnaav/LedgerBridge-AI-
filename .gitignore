@@ -1,8 +1,49 @@
 __pycache__/
 *.pyc
 .pytest_cache/
-.pytest-audit-temp/
+.pytest-*/
 pytest-cache-files-*/
 .ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
 .venv/
 venv/
+
+# Local IDE/editor metadata
+.vscode/
+.idea/
+*.code-workspace
+.fleet/
+
+# Local AI coding-tool/session metadata (never project source)
+.claude/
+.codex/
+.cursor/
+.windsurf/
+.continue/
+.aider*
+AGENTS.md
+CLAUDE.md
+CODEX.md
+
+# Local scratch files and generated run output
+*.log
+*.tmp
+*.bak
+.benchmark_tmp/
+.test-*.json
+.test-*.csv
+benchmark_report.json
+report.json
+exceptions.csv
+demo-output.txt
+demo_dashboard.html
+heldout_report.json
+heldout_dashboard.html
+three_way_report.json
+
+# OS metadata
+.DS_Store
+Thumbs.db
