@@ -13,7 +13,13 @@ from typing import Literal
 from .models import RunReport
 
 OLLAMA_URL = "http://localhost:11434/api/generate"
-TIMEOUT_SECONDS = 5
+DEFAULT_MODEL = "qwen3:4b-instruct"
+# Local CPU inference genuinely takes several seconds, more on a cold model
+# load -- measured 3-12s for a trivial prompt on a 4B model. A short timeout
+# here doesn't fail safely, it just makes the "ollama" path silently look
+# unavailable and falls back to the template every time. 20s errs toward
+# actually using the model when it's there.
+TIMEOUT_SECONDS = 20
 
 _SYSTEM_PROMPT = (
     "You narrate a deterministic financial reconciliation report for a human reviewer. "
@@ -63,7 +69,7 @@ def _decision_dict(report: RunReport, record_id: str) -> dict | None:
 
 
 def explain_narrative(
-    report: RunReport, record_id: str, model: str = "llama3.2"
+    report: RunReport, record_id: str, model: str = DEFAULT_MODEL
 ) -> NarrationResult:
     decision = _decision_dict(report, record_id)
     if decision is None:
@@ -85,7 +91,7 @@ def explain_narrative(
 
 
 def summarize_exceptions(
-    report: RunReport, top_n: int = 5, model: str = "llama3.2"
+    report: RunReport, top_n: int = 5, model: str = DEFAULT_MODEL
 ) -> NarrationResult:
     exceptions = [d.to_dict() for d in report.decisions if d.status == "UNMATCHED"]
     by_currency: dict[str, float] = {}

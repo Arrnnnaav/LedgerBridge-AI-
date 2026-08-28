@@ -32,7 +32,7 @@ python main.py --three-way-demo --output three_way_report.json       # + razorpa
 python -m pytest -q                                                   # 45/45
 ```
 
-The demo uses seed `42`, so repeated runs produce the same records and decisions. Runtime matching never reads ground truth; `evaluate.py` scores a report against it offline, after the fact — the matcher never sees it. `--natural` and `--narrate` call a local Ollama model if one is running (`ollama pull llama3.2`); without it, they fall back to deterministic template narration automatically — the CLI works fully either way, and every narrated line discloses which path produced it. Full command reference (held-out evaluation, robustness benchmark, scale benchmark) is below.
+The demo uses seed `42`, so repeated runs produce the same records and decisions. Runtime matching never reads ground truth; `evaluate.py` scores a report against it offline, after the fact — the matcher never sees it. `--natural` and `--narrate` call a local Ollama model if one is running (default `qwen3:4b-instruct`, override with `--ollama-model`; `ollama pull qwen3:4b-instruct` if you don't have it — any pulled model works); without it, they fall back to deterministic template narration automatically — the CLI works fully either way, and every narrated line discloses which path produced it. Full command reference (held-out evaluation, robustness benchmark, scale benchmark) is below.
 
 ## Pipeline
 

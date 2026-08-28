@@ -17,7 +17,7 @@ from finance_controller.metrics import (
     print_settlement_report,
     write_report,
 )
-from finance_controller.narration import explain_narrative, summarize_exceptions
+from finance_controller.narration import DEFAULT_MODEL, explain_narrative, summarize_exceptions
 from finance_controller.reporting import finalize_report
 from finance_controller.settlement_matcher import reconcile_three_way
 from finance_controller.three_way_demo import write_three_way_demo_data
@@ -33,7 +33,7 @@ def run(
     narrate=False,
     natural=False,
     dashboard=None,
-    ollama_model="llama3.2",
+    ollama_model=DEFAULT_MODEL,
 ):
     if demo:
         rows, _ = write_demo_data()
@@ -125,7 +125,7 @@ if __name__ == "__main__":
     parser.add_argument(
         "--dashboard", help="write a self-contained HTML dashboard to this path"
     )
-    parser.add_argument("--ollama-model", dest="ollama_model", default="llama3.2")
+    parser.add_argument("--ollama-model", dest="ollama_model", default=DEFAULT_MODEL)
     parser.add_argument(
         "--razorpay",
         help="razorpay settlement CSV -- enables three-way mode (with --bank/--ledger)",
